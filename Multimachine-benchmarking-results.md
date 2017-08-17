@@ -2,8 +2,8 @@
 
 ### avazu dataset
 
-| device | num_workers | batch_size | output_dim | runtime (s) | epoch |
-| ------ | ---------- | ---------- | ----------- | ----- | --- |
+| device | num_workers | batch_size | output_dim | runtime (s) / epoch |
+| ------ | ---------- | ---------- | ----------- | ----- |
 | cpu/32 cores | 1 | 8192 | 1024 | 46.97 |
 | cpu/32 cores | 2 | 8192 | 1024 | 27.82 |
 | cpu/32 cores | 4 | 8192 | 1024 | 16.12 |
