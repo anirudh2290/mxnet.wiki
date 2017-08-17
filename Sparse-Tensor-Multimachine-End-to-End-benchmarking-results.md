@@ -22,6 +22,10 @@
 | cpu/32 cores | 8 | 8192 | 2048 | 19.21 |
 | cpu/32 cores | 12 | 8192 | 2048 | 15.05 |
 | cpu/32 cores | 16 | 8192 | 2048 | 10.75 |
+
+
+| device | num_workers | batch_size | output_dim | runtime (s) / epoch |
+| ------ | ---------- | ---------- | ----------- | ----- |
 | cpu/32 cores| 16 | 4096 | 8 | 5.03 |
 | cpu/32 cores| 16 | 4096 | 32 | 7.07 |
 | cpu/32 cores| 16 | 4096 | 64 | 10.13 |
