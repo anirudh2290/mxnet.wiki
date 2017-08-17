@@ -3,6 +3,7 @@
 ### avazu dataset (Dist sync mode)
 
 | device | num_workers | batch_size | output_dim | runtime (s) / epoch |Speedup(over 1 num_worker)|
+| ------ | ---------- | ---------- | ----------- | ----- | ---- |
 | cpu/32 cores |1|8192|1024|46.97|1|
 | cpu/32 cores |2|8192|1024|27.82|1.688353702|
 | cpu/32 cores |4|8192|1024|16.12|2.913771712|
