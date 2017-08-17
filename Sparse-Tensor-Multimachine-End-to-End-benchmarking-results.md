@@ -23,6 +23,7 @@
 | cpu/32 cores | 12 | 8192 | 2048 | 15.05 |
 | cpu/32 cores | 16 | 8192 | 2048 | 10.75 |
 
+### kdda dataset (Dist sync mode)
 
 | device | num_workers | batch_size | output_dim | runtime (s) / epoch |
 | ------ | ---------- | ---------- | ----------- | ----- |
