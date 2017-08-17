@@ -25,6 +25,8 @@
 
 ### avazu dataset (Dist async mode)
 
+| device | num_workers | batch_size | output_dim | runtime (s) / epoch |
+| ------ | ---------- | ---------- | ----------- | ----- |
 | cpu/32 cores| 1 | 8192 | 1024 | 52.66 |
 | cpu/32 cores| 2 | 8192 | 1024 | 19.40 |
 | cpu/32 cores| 4 | 8192 | 1024 | 10.82 |
