@@ -1,6 +1,6 @@
 ## Dataset
 
-### avazu dataset
+### avazu dataset (Dist sync mode)
 
 | device | num_workers | batch_size | output_dim | runtime (s) / epoch |
 | ------ | ---------- | ---------- | ----------- | ----- |
