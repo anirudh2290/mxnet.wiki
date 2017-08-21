@@ -80,12 +80,12 @@
 #### batch_size = 32768, output_dim = 32
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
-|cpu/32 cores| 1 | 6.35808181763|
-|cpu/32 cores| 2 | 5.60388302803|
-|cpu/32 cores| 4 | 5.15187907219|
-|cpu/32 cores| 8 | 3.91412210464|
-|cpu/32 cores| 12 | 7.68438100815|
-|cpu/32 cores| 16 | 5.63936805725|
+|cpu/32 cores| 1 | 6.35808181763|1.00|
+|cpu/32 cores| 2 | 5.60388302803|1.13|
+|cpu/32 cores| 4 | 5.15187907219|1.23|
+|cpu/32 cores| 8 | 3.91412210464|1.62|
+|cpu/32 cores| 12 | 7.68438100815|0.83|
+|cpu/32 cores| 16 | 5.63936805725|1.13|
 
 
 ### avazu dataset (Dist async mode)
