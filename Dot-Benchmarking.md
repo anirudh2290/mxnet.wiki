@@ -606,17 +606,21 @@ Average runtime speedup dot(csr^T, default): 1.6
 ## Uniform Distribution
 
 ### MXNet dot(csr, default) with Feature_Dim: 8M, Output_dim: 32, Batch_size: 128
-![uniform_feature_1m](https://user-images.githubusercontent.com/1522319/29439589-89005ff0-8373-11e7-9a11-0e3748e336fc.png)
+
+![uniform_feature_8m](https://user-images.githubusercontent.com/1522319/29502930-9066c168-85e8-11e7-8d70-16f9b5efd3bd.png)
 
 
 ### MXNet dot(csr, default) with Feature_Dim: 1M, Output_dim: 1000, Batch_size: 128
-![uniform_feature_dim8m](https://user-images.githubusercontent.com/1522319/29439611-a986f284-8373-11e7-88ab-7816158053c4.png)
+
+![uniform_feature_1m](https://user-images.githubusercontent.com/1522319/29503013-2dd00180-85e9-11e7-91f4-586c9e70744a.png)
+
 
 ## Powerlaw distribution 
 
 ### MXNet dot(csr, default) with Feature_Dim: 8M, Output_dim: 32, Batch_size: 128
-![powerlaw_featuredim1m](https://user-images.githubusercontent.com/1522319/29439617-b482d84c-8373-11e7-85c7-e98ed8bdeddd.png)
 
+![powerlaw_feature_8m](https://user-images.githubusercontent.com/1522319/29503113-e01ad23e-85e9-11e7-8f68-7b8198229e92.png)
 
 ### MXNet dot(csr, default) with Feature_Dim: 1M, Output_dim: 1000, Batch_size: 128
-![powerlawfeaturedim8m](https://user-images.githubusercontent.com/1522319/29439622-b9d67754-8373-11e7-965c-974f1e30224a.png)
+
+![powerlaw_feature_1m](https://user-images.githubusercontent.com/1522319/29503081-b02c091c-85e9-11e7-869e-c7411c7b12fd.png)
