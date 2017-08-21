@@ -5,7 +5,7 @@
 #### batch_size = 8192, output_dim = 1024
 
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
-| ------ | ---------- | ---------- | ----------- | ----- | ---- |
+| ------ | ---------- | ----- | ---- |
 | cpu/32 cores |1|46.97|1|
 | cpu/32 cores |2|27.82|1.688353702|
 | cpu/32 cores |4|16.12|2.913771712|
@@ -16,7 +16,7 @@
 #### batch_size = 32784, output_dim = 1024
 
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
-| ------ | ---------- | ---------- | ----------- | ----- | ---- |
+| ------ | ---------- | ----- | ---- |
 | cpu/32 cores |1|16.2|1|
 | cpu/32 cores |2|9.42|1.719745223|
 | cpu/32 cores |4|5.24|3.091603053|
@@ -27,7 +27,7 @@
 #### batch_size = 8192, output_dim = 2048
 
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
-| ------ | ---------- | ---------- | ----------- | ----- | ---- |
+| ------ | ---------- | ----- | ---- |
 | cpu/32 cores |1|83.72|1|
 | cpu/32 cores |2|41.36|2.02417795|
 | cpu/32 cores |4|21.73|3.85273815|
