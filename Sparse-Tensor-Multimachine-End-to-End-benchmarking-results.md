@@ -35,6 +35,21 @@
 | cpu/32 cores |12|15.05|5.562790698|
 | cpu/32 cores |16|10.75|7.787906977|
 
+
+### avazu dataset (Dist async mode)
+
+#### batch_size = 32784, output_dim = 1024
+
+| device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
+| ------ | ---------- | ----- | ---- |
+| cpu/32 cores| 1 |17.3528699875 | 1 |
+| cpu/32 cores| 2 |8.03037190437 | 2.16 | 
+| cpu/32 cores| 4 |4.0869781971 | 4.24 |
+| cpu/32 cores| 8 |2.23248100281 | 7.77 |
+| cpu/32 cores| 12 |1.43042182922 | 12.13 |
+| cpu/32 cores| 16 |1.11395311356 | 15.58 |
+
+
 ### kdda dataset (Dist sync mode)
 
 #### batch_size = 4096, output_dim = 8
@@ -87,22 +102,3 @@
 |cpu/32 cores| 12 | 7.68438100815|0.83|
 |cpu/32 cores| 16 | 5.63936805725|1.13|
 
-
-### avazu dataset (Dist async mode)
-
-| device | num_workers | batch_size | output_dim | runtime (s) / epoch |Speedup(over 1 num_worker)|
-| ------ | ---------- | ---------- | ----------- | ----- | ---- |
-| cpu/32 cores| 1 | 32784 | 1024 | 17.3528699875 | 1 |
-| cpu/32 cores| 2 | 32784 | 1024 | 8.03037190437 | 2.16 | 
-| cpu/32 cores| 4 | 32784 | 1024 | 4.0869781971 | 4.24 |
-| cpu/32 cores| 8 | 32784 | 1024 | 2.23248100281 | 7.77 |
-| cpu/32 cores| 12 | 32784 | 1024 | 1.43042182922 | 12.13 |
-| cpu/32 cores| 16 | 32784 | 1024 | 1.11395311356 | 15.58 |
-
-### kdda dataset (Dist sync mode)
-
-| device | num_workers | batch_size | output_dim | runtime (s) / epoch |
-| ------ | ---------- | ---------- | ----------- | ----- |
-| cpu/32 cores| 16 | 4096 | 8 | 5.03 |
-| cpu/32 cores| 16 | 4096 | 32 | 7.07 |
-| cpu/32 cores| 16 | 4096 | 64 | 10.13 |
