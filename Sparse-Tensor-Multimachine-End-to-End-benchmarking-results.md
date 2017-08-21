@@ -102,3 +102,42 @@
 |cpu/32 cores| 12 | 7.68438100815|0.83|
 |cpu/32 cores| 16 | 5.63936805725|1.13|
 
+### Criteo dataset (Dist sync mode)
+
+#### batch_size = 16384, output_dim = 8
+| device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
+| ------ | ---------- | ----- | ---- |
+cpu/32 cores| 1 | 2.32318115234 | 1.00 |
+cpu/32 cores| 2 | 2.11369204521 | 1.10 |
+cpu/32 cores| 4 | 1.92740702629 | 1.21 |
+cpu/32 cores| 8 | 2.91674613953 | 0.80 |
+cpu/32 cores| 12 | 3.62014889717 | 0.64 |
+cpu/32 cores| 16 | 1.57882404327 | 1.47 |
+
+#### batch_size = 16384, output_dim = 32
+| device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
+| ------ | ---------- | ----- | ---- |
+cpu/32 cores| 1 | 3.02377891541 | 1 |
+cpu/32 cores| 2 | 2.54083609581 | 1.19  |
+cpu/32 cores| 4 | 3.65200901031 | 0.82 |
+cpu/32 cores| 8 | 3.04165101051 | 0.99  |
+cpu/32 cores| 12 | 9.19976615906 | 0.33 |
+cpu/32 cores| 16 | 6.93858098984 | 0.43 |
+
+#### batch_size = 16384, output_dim = 64
+| device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
+| ------ | ---------- | ----- | ---- |
+cpu/32 cores| 1 | 4.06978201866 | 1 |
+cpu/32 cores| 2 | 3.58673596382 | 1.13 |
+cpu/32 cores| 4 | 14.6646280289 | 0.28 |
+cpu/32 cores| 8 | 2.45361685753 | 1.66 |
+cpu/32 cores| 12 | 15.3352570534 | 0.26 |
+cpu/32 cores| 16 | 13.1586990356 | 0.31 |
+
+#### batch_size = 32784, output_dim = 32
+| device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
+| ------ | ---------- | ----- | ---- |
+cpu/32 cores| 1 | 3.08682513237 | 1 |
+cpu/32 cores| 2 | 3.15191912651 | 0.97 |
+cpu/32 cores| 4 | 7.79237604141 | 0.40 |
+cpu/32 cores| 8 | 1.97372293472 | 1.56 |
