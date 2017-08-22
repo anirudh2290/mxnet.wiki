@@ -45,13 +45,13 @@ Below are the average speedups for different batch_sizes, feature_dims and outpu
 
 ### Uniform Distribution
 
-Average runtime speedup over all values in the scipy mxnet comparison table:  dot(csr, default): 15.8
-Average runtime speedup over all values in the scipy mxnet comparison table:  dot(csr^T, default): 2.4
+* Average runtime speedup over all values in the scipy mxnet comparison table:  dot(csr, default): 15.8
+* Average runtime speedup over all values in the scipy mxnet comparison table:  dot(csr^T, default): 2.4
 
 ### Powerlaw Distribution
 
-Average runtime speedup over all values in the scipy mxnet comparison table: dot(csr, default): 3.4
-Average runtime speedup over all values in the scipy mxnet comparison table: dot(csr^T, default): 1.6
+* Average runtime speedup over all values in the scipy mxnet comparison table: dot(csr, default): 3.4
+* Average runtime speedup over all values in the scipy mxnet comparison table: dot(csr^T, default): 1.6
 
 ## Benchmarking Result (Real Dataset)
 **Hardware**: r4.8xlarge
