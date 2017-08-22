@@ -1,40 +1,38 @@
 ## Dataset
 
-### avazu dataset (Dist sync mode)
+## avazu dataset (Dist sync mode)
 
-#### batch_size = 8192, output_dim = 1024
+### batch_size = 8192, output_dim = 1024
 
-| device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
+|device|num_workers|runtime(s) / epoch|Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
-| cpu/32 cores |1|46.97|1|
-| cpu/32 cores |2|27.82|1.69|
-| cpu/32 cores |4|16.12|2.91|
-| cpu/32 cores |8|8.16|5.76|
-| cpu/32 cores |12|11.21|4.19|
-| cpu/32 cores |16|8.24|5.70|
+|cpu/32 cores| 1 | 36.3758130074 | 1.00 |
+|cpu/32 cores| 2 | 22.0839009285 | 1.64 |
+|cpu/32 cores| 4 | 12.7747744322 | 2.85 |
+|cpu/32 cores| 8 | 6.9007114172 | 5.27 |
+|cpu/32 cores| 12 | 12.4136984348 | 2.93 |
+|cpu/32 cores| 16 | 9.30134546757 | 3.91 |
 
-#### batch_size = 32784, output_dim = 1024
+### batch_size = 32784, output_dim = 1024
 
-| device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
+|device|num_workers|runtime(s) / epoch|Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
-| cpu/32 cores |1|16.2|1|
-| cpu/32 cores |2|9.42|1.72|
-| cpu/32 cores |4|5.24|3.09|
-| cpu/32 cores |8|3.41|4.75|
-| cpu/32 cores |12|2.75|5.89|
-| cpu/32 cores |16|2.36|6.86|
+|cpu/32 cores| 1 | 18.9046385288 | 1.00 |
+|cpu/32 cores| 2 | 8.12367641926 | 2.32 |
+|cpu/32 cores| 4 | 5.31527853012 | 3.56 |
+|cpu/32 cores| 8 | 2.56273150444 | 7.38 |
+|cpu/32 cores| 12 | 5.10147607327 | 3.70 |
+|cpu/32 cores| 16 | 4.23134636879 | 4.47 |
 
-#### batch_size = 8192, output_dim = 2048
+### batch_size = 8192, output_dim = 2048
 
-| device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
+|device|num_workers|runtime(s) / epoch|Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
-| cpu/32 cores |1|83.72|1|
-| cpu/32 cores |2|41.36|2.02|
-| cpu/32 cores |4|21.73|3.85|
-| cpu/32 cores |8|19.21|4.35|
-| cpu/32 cores |12|15.05|5.56|
-| cpu/32 cores |16|10.75|7.78|
-
+|cpu/32 cores| 2 | 34.2343200445 | 1.00 |
+|cpu/32 cores| 4 | 17.4517123699 | 1.96 |
+|cpu/32 cores| 8 | 7.90580999851 | 4.33 |
+|cpu/32 cores| 12 | 6.31296598911 | 5.42 |
+|cpu/32 cores| 16 | 4.4458065033 | 7.70 |
 
 ### avazu dataset (Dist async mode)
 
