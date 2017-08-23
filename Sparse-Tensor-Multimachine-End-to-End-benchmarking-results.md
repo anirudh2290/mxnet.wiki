@@ -39,7 +39,7 @@
 #### batch_size = 32784, output_dim = 1024
 
 |device|num_workers|runtime(s)/epoch w0|runtime(s)/epoch w1|runtime(s)/epoch w2|runtime(s)/epoch w3|runtime(s)/epoch w4|runtime(s)/epoch w5|runtime(s)/epoch w6|runtime(s)/epoch w7|runtime(s)/epoch w8|runtime(s)/epoch w9|runtime(s)/epoch w10|runtime(s)/epoch w11|runtime(s)/epoch w12|runtime(s)/epoch w13|runtime(s)/epoch w14|runtime(s)/epoch w15|
-|device|num_workers|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |cpu/32 cores| 1 | 16.7616651058 |||||||||||||||
 |cpu/32 cores| 2 | 7.7203874588 | 7.9950209856 |||||||||||||
 
