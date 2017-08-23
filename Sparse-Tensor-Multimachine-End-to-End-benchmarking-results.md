@@ -36,7 +36,7 @@
 
 ### avazu dataset (Dist async mode)
 
-#### batch_size = 32784, output_dim = 1024
+#### batch_size = 32784, output_dim = 1024, rwi = runtime of worker i
 
 |device|num_workers|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
