@@ -50,7 +50,7 @@
 
 ### kdda dataset (Dist sync mode)
 
-# batch_size: 4096, output_dim = 8
+#### batch_size: 4096, output_dim = 8
 
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
@@ -61,7 +61,7 @@
 |cpu/32 cores| 12 | 6.18298983574 | 1.62 |
 |cpu/32 cores| 16 | 5.57703089714 | 1.80 |
 
-# batch_size = 4096, output_dim = 32
+#### batch_size = 4096, output_dim = 32
 
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
@@ -72,7 +72,7 @@
 |cpu/32 cores| 12 | 7.55449104309 | 2.29 |
 |cpu/32 cores| 16 | 6.91848897934 | 2.50 |
 
-# batch_size = 4096, output_dim = 64
+#### batch_size = 4096, output_dim = 64
 
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
@@ -83,7 +83,7 @@
 |cpu/32 cores| 12 | 10.2810430527 | 2.48 |
 |cpu/32 cores| 16 | 9.05991292 | 2.81 |
 
-# batch_size = 16384, output_dim = 32
+#### batch_size = 16384, output_dim = 32
 
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
@@ -94,7 +94,7 @@
 |cpu/32 cores| 12 | 4.35886645317 | 1.70 |
 |cpu/32 cores| 16 | 4.75625407696 | 1.56 |
 
-# batch_size = 16384, output_dim = 32
+#### batch_size = 16384, output_dim = 32
 
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
@@ -107,7 +107,7 @@
 
 ### Criteo dataset (Dist sync mode)
 
-# batch_size = 4096, output_dim = 32
+#### batch_size = 4096, output_dim = 32
 
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
@@ -118,7 +118,7 @@
 |cpu/32 cores| 12 | 6.34300339222 | 1.01 |
 |cpu/32 cores| 16 | 4.085318923 | 1.56 |
 
-# batch_size = 16384, output_dim = 32
+#### batch_size = 16384, output_dim = 32
 
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
@@ -129,7 +129,7 @@
 |cpu/32 cores| 12 | 5.53304100037 | 0.53 |
 |cpu/32 cores| 16 | 4.4876819849 | 0.65 |
 
-# batch_size = 32768, output_dim = 32
+#### batch_size = 32768, output_dim = 32
 
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
@@ -138,7 +138,7 @@
 |cpu/32 cores| 4 | 2.31125032902 | 1.24 |
 |cpu/32 cores| 8 | 2.03354299068 | 1.41 |
 
-# batch_size = 4096, output_dim = 8
+#### batch_size = 4096, output_dim = 8
 
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
@@ -149,7 +149,7 @@
 |cpu/32 cores| 12 | 4.77886462212 | 0.78 |
 |cpu/32 cores| 16 | 3.95124304295 | 0.95 |
 
-# batch_size = 4096, output_dim = 64
+#### batch_size = 4096, output_dim = 64
 
 | device | num_workers | runtime (s) / epoch |Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
