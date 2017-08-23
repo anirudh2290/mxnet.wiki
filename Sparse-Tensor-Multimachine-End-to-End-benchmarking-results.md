@@ -1,8 +1,8 @@
 ## Dataset
 
-## avazu dataset (Dist sync mode)
+### avazu dataset (Dist sync mode)
 
-### batch_size = 8192, output_dim = 1024
+#### batch_size = 8192, output_dim = 1024
 
 |device|num_workers|runtime(s) / epoch|Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
@@ -13,7 +13,7 @@
 |cpu/32 cores| 12 | 12.4136984348 | 2.93 |
 |cpu/32 cores| 16 | 9.30134546757 | 3.91 |
 
-### batch_size = 32784, output_dim = 1024
+#### batch_size = 32784, output_dim = 1024
 
 |device|num_workers|runtime(s) / epoch|Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
@@ -24,7 +24,7 @@
 |cpu/32 cores| 12 | 5.10147607327 | 3.70 |
 |cpu/32 cores| 16 | 4.23134636879 | 4.47 |
 
-### batch_size = 8192, output_dim = 2048
+#### batch_size = 8192, output_dim = 2048
 
 |device|num_workers|runtime(s) / epoch|Speedup(over 1 num_worker)|
 | ------ | ---------- | ----- | ---- |
