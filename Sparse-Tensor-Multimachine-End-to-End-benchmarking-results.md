@@ -173,6 +173,7 @@
 |cpu/32 cores| 12 | 6.27541100979 | 1.24 |
 |cpu/32 cores| 16 | 3.96238899231 | 1.97 |
 
+### Criteo dataset (Dist async mode)
 #### batch_size = 4096, output_dim = 32
 
 |device|num_workers|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|Average runtime/worker|Speedup|
