@@ -188,6 +188,7 @@
 ### Cost Bifurcation
 #### Single Machine, kvstore = local
 | device | num_workers | io cost | compute cost | dataset |
+| --- |  --- | --- | --- | --- |
 |cpu/32 cores| 1 | 1.67846608162 | 19.6437791586 | avazu |
 |cpu/32 cores| 1 | 0.539982557297 | 18.4349952936 | kdda |
 |cpu/32 cores| 1 | 0.598968029022 | 14.3650954962 | criteo |
