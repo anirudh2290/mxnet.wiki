@@ -186,7 +186,7 @@
 |cpu/32 cores|16|0.752157368|7.389670503|0.57180357|0.723650575|0.658660054|0.709668994|0.710611582|0.734459162|0.67770946|0.694684505|0.705137491|0.72518599|0.744078517|0.789204597|0.744616508|0.796233416|1.13111949|0.917693973|
 
 ### Cost Bifurcation
-#### Single Machine, IO and Compute Cost, kvstore = None
+#### Single Machine, IO Cost, Compute Cost, kvstore = None
 | device | num_workers | io cost | compute cost | dataset |
 | --- |  --- | --- | --- | --- |
 |cpu/32 cores| 1 | 3.47042353948 | 10.2430289321 | avazu |
