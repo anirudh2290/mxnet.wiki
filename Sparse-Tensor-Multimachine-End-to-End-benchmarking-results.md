@@ -277,7 +277,7 @@
 
 #### Single Machine (Communication cost only with only row_sparse_pull) (num_workers = 1,2,4)
 |device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|
-|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|
 |cpu/36 cores|1|1.836877902|1|1.836877902||||
 |cpu/36 cores|2|3.729246643|0.492560047|3.74844265|3.710050636|||
 |cpu/36 cores|4|7.104079114|0.258566645|7.177342335|6.979807986|7.095527331|7.163638804|
