@@ -231,7 +231,7 @@
 
 ##### avazu
 
-|device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
+|device|num_workers|Average runtime/worker|Speedup*num_workers|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |cpu/36 cores|1|3.634003162|1|3.634003162||||||||||||||||
 |cpu/36 cores|2|3.808761107|0.954116853|3.593764755|4.023757458|||||||||||||||
@@ -242,7 +242,7 @@
 
 ##### kdda
 
-|device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
+|device|num_workers|Average runtime/worker|Speedup*num_workers|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |cpu/36 cores|1|2.372903532|1|2.372903532||||||||||||||||
 |cpu/36 cores|2|2.398139437|0.989476882|2.384773334|2.41150554|||||||||||||||
@@ -253,7 +253,7 @@
 
 ##### criteo
 
-|device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
+|device|num_workers|Average runtime/worker|Speedup*num_workers|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |cpu/36 cores|1|3.290600803|1|3.290600803||||||||||||||||
 |cpu/36 cores|2|3.116559055|1.0558442|3.061157333|3.171960778|||||||||||||||
@@ -266,7 +266,7 @@
 
 ##### avazu
 
-|device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
+|device|num_workers|Average runtime/worker|Speedup*num_workers|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |cpu/36 cores|1|2.333899127|1|2.333899127||||||||||||||||
 |cpu/36 cores|2|2.279440496|1.023891227|2.258470085|2.300410906|||||||||||||||
