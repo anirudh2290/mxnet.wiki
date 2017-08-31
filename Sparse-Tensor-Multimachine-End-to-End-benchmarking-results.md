@@ -276,7 +276,7 @@
 |cpu/36 cores|16|3.556790431|0.656181232*16|2.571278095|3.54770422|3.501118554|3.540241851|3.427836551|3.796001514|3.568371031|3.615567817|3.701765564|3.922567606|3.567706903|3.520880302|3.621321148|3.816961421|3.561115954|3.628208372|
 
 #### Single Machine (Communication cost only with only row_sparse_pull) (num_workers = 1,2,4)
-|device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|
+|device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|
 |---|---|---|---|---|---|---|---|---|
 |cpu/36 cores|1|1.836877902|1|1.836877902||||
 |cpu/36 cores|2|3.729246643|0.492560047|3.74844265|3.710050636|||
