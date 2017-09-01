@@ -283,7 +283,7 @@
 |cpu/36 cores|2|3.729246643|0.492560047|3.74844265|3.710050636|||
 |cpu/36 cores|4|7.104079114|0.258566645|7.177342335|6.979807986|7.095527331|7.163638804|
 
-#### Multiple Machine (One Machine Per worker) (Communication cost only with row_sparse_pull) (Excludes the cost of copying to/from buffer on client side and server side
+#### Multiple Machine (One Machine Per worker) (Communication cost only with row_sparse_pull) (Excludes the cost of copying to/from buffer on client side and server side)
 ##### kdda
 |device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
