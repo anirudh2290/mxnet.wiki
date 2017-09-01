@@ -275,7 +275,7 @@
 |cpu/36 cores|12|3.147118153|0.741598826*12|2.501812299|2.505263249|2.546730227|2.607189735|2.626246903|3.585971117|3.533627907|3.605628067|3.481607252|3.617509577|3.702309503|3.451522006|||||
 |cpu/36 cores|16|3.556790431|0.656181232*16|2.571278095|3.54770422|3.501118554|3.540241851|3.427836551|3.796001514|3.568371031|3.615567817|3.701765564|3.922567606|3.567706903|3.520880302|3.621321148|3.816961421|3.561115954|3.628208372|
 
-#### Single Machine (Communication cost only with only row_sparse_pull) (num_workers = 1,2,4)
+#### Single Machine (Communication cost only with row_sparse_pull) (num_workers = 1,2,4)
 ##### kdda
 |device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|
 |---|---|---|---|---|---|---|---|
@@ -283,6 +283,8 @@
 |cpu/36 cores|2|3.729246643|0.492560047|3.74844265|3.710050636|||
 |cpu/36 cores|4|7.104079114|0.258566645|7.177342335|6.979807986|7.095527331|7.163638804|
 
+#### Multiple Machine (One Machine Per worker) (Communication cost only with row_sparse_pull)
+##### kdda
 |device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |cpu/36 cores|1|1.576302793|1|1.576302793||||||||||||||||
