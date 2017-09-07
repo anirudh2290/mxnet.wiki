@@ -19,7 +19,7 @@
 
 ## RSP vs Dense Storage Comparison
 
-* Allocated a uniformly distributed ndarray for rsp and dense of shape (128, 1M) and compared peak memory consumption
+* Allocated a uniformly distributed ndarray for rsp and dense of shape (1M, 256) and compared peak memory consumption
 * NOTE: for rsp density doesn't mean number of nnzs / total elements in the matrix. 
 
 |Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
@@ -41,6 +41,7 @@
 
 ## dot(csr, rsp) vs dot(csr, dense) Peak Memory consumption Comparison
 * rhs_density is the same as lhs_density
+* lhs_shape = (128, 1000000) , rhs_shape = (1000000, 256)
 
 |Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
 | --- | --- | --- | --- |
@@ -58,6 +59,7 @@
 
 ## dot(csr, rsp) vs dot(dense, dense) Peak Memory consumption Comparison
 * rhs_density is the same as lhs_density
+* lhs_shape = (128, 1000000) , rhs_shape = (1000000, 256)
 
 |Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
 | --- | --- | --- | --- |
