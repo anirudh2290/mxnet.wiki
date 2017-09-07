@@ -17,7 +17,7 @@
 |5.12|846|1456|1.721040189|
 |10.24|1626|1456|0.895448954|
 
-## dot(csr, rsp) vs dot(dense, dense) Peak Memory consumption Comparison
+## dot(csr, rsp) vs dot(csr, dense) Peak Memory consumption Comparison
 * rhs_density is the same as lhs_density
 
 |Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
