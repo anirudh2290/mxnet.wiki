@@ -1,3 +1,7 @@
+# Phase1 Summary
+
+We tried distributed training for upto 16 workers for multiple combinations of batch_size and output_dim in the modes dist_sync and dist_async. The dist_async seems to scale much better compared to dist_sync and we get almost linear speedups. Dist_sync doesn't give linear speedup for more than 2 machines in most cases. For dist_async, we are able to get close to linear speedup upto 8 machines for the combination of batch_size and output_dim tested.
+
 ## Dataset
 
 ### avazu dataset (Dist sync mode)
