@@ -20,7 +20,7 @@
 ## RSP vs Dense Storage Comparison
 
 * Allocated a uniformly distributed ndarray for rsp and dense of shape (128, 1M) and compared peak memory consumption
-* NOTE: for rsp density doesnt mean number of nnzs / total elements in the matrix. It means the number of non zero rows / total number of rows.
+* NOTE: for rsp density doesn't mean number of nnzs / total elements in the matrix. 
 
 |Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
 | --- | --- | --- | --- |
