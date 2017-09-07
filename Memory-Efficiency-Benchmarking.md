@@ -1,5 +1,6 @@
-=== CSR vs Dense Storage Comparison ===
-* Dimensions: 128 * 1M
+## CSR vs Dense Storage Comparison
+
+**Dimensions: 128 * 1M**
 
 |Density|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
 | --- | --- | --- | --- |
