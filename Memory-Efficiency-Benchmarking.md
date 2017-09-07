@@ -55,6 +55,7 @@
 
 ## dot(csr, rsp) vs dot(dense, dense) Peak Memory consumption Comparison
 * rhs_density is the same as lhs_density
+
 |Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
 | --- | --- | --- | --- |
 |0.01|52|3380|65|
