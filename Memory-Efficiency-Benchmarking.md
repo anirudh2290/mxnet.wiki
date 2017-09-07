@@ -1,6 +1,6 @@
 ## CSR vs Dense Storage Comparison
 
-**Dimensions: 128 * 1M, rhs_density = 5%**
+**Dimensions: 128 * 1M**
 * Allocated a uniformly distributed ndarray for sparse and dense of shape (128, 1M) and compared peak memory consumption
 
 |Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
@@ -16,6 +16,24 @@
 |2.56|437|1456|3.33180778|
 |5.12|846|1456|1.721040189|
 |10.24|1626|1456|0.895448954|
+
+## RSP vs Dense Storage Comparison
+
+* Allocated a uniformly distributed ndarray for rsp and dense of shape (128, 1M) and compared peak memory consumption
+
+|Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
+| --- | --- | --- | --- |
+|0.16|43|1456|33.86046512|
+|0.32|55|1456|26.47272727|
+|0.64|66|1456|22.06060606|
+|1.28|78|1456|18.66666667|
+|2.56|112|1456|13|
+|5.12|146|1456|9.97260274|
+|10.24|169|1456|8.615384615|
+|20.48|250|1456|5.824|
+|40.96|630|1456|2.311111111|
+|81.92|1240|1456|1.174193548|
+
 
 ## dot(csr, rsp) vs dot(csr, dense) Peak Memory consumption Comparison
 * rhs_density is the same as lhs_density
