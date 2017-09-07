@@ -20,7 +20,7 @@
 ## RSP vs Dense Storage Comparison
 
 * Allocated a uniformly distributed ndarray for rsp and dense of shape (1M, 256) and compared peak memory consumption
-* NOTE: for rsp density doesn't mean number of nnzs / total elements in the matrix. the density is approximately equal to the number of non zero rows from the total number of rows (This is because rand_ndarray tries to generate a single dimension array with shape (shape[0]) with random values between 0 and 1 and selects only those indexes from array with values less than density. This array is used as the indices array and the rest are set to zeros.  Thus the density is approximately equal to the number of non zero rows/total rows)
+* NOTE: for rsp density doesn't mean number of nnzs / total elements in the matrix. the density is approximately equal to the ratio of non zero rows to the total number of rows (This is because rand_ndarray tries to generate a single dimension array with shape (shape[0]) with random values between 0 and 1 and selects only those indexes from array with values less than density. This array is used as the indices array and the rest are set to zeros.  Thus the density is approximately equal to the number of non zero rows/total rows)
 
 |Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
 | --- | --- | --- | --- |
