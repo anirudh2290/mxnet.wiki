@@ -20,24 +20,24 @@
 ## RSP vs Dense Storage Comparison
 
 * Allocated a uniformly distributed ndarray for rsp and dense of shape (1M, 256) and compared peak memory consumption
-* NOTE: for rsp density doesn't mean number of nnzs / total elements in the matrix. the density is approximately equal to the ratio of non zero rows to the total number of rows (This is because rand_ndarray tries to generate a single dimension array with shape (shape[0]) with random values between 0 and 1 and selects only those indexes from array with values less than density. This array is used as the indices array and the rest are set to zeros.  Thus the density is approximately equal to the number of non zero rows/total rows)
+* NOTE: for rsp density doesn't mean number of nnzs / total elements in the matrix. the density is approximately equal to the ratio of non zero rows to the total number of rows (This is because rand_ndarray tries to generate a single dimension array with shape (shape[0]) with random values between 0 and 1 and selects only those indexes from array with values less than density. This array is used as the indices array and the rest are set to zeros.  Thus the density is in most cases equal to the number of non zero rows/total rows)
 
 |Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
 | --- | --- | --- | --- |
-|0.01|52|1456|28|
-|0.02|52|1456|28|
-|0.04|52|1456|28|
-|0.08|54|1456|26.96296296|
-|0.16|56|1456|26|
-|0.32|61|1456|23.86885246|
-|0.64|70|1456|20.8|
-|1.28|88|1456|16.54545455|
-|2.56|126|1456|11.55555556|
-|5.12|202|1456|7.207920792|
-|10.24|351|1456|4.148148148|
-|20.48|654|1456|2.226299694|
-|40.96|1222|1456|1.191489362|
-|81.92|2399|1456|0.60691955|
+|0.01|52|2903|55.82692308|
+|0.02|52|2903|55.82692308|
+|0.04|52|2903|55.82692308|
+|0.08|54|2903|53.75925926|
+|0.16|56|2903|51.83928571|
+|0.32|61|2903|47.59016393|
+|0.64|70|2903|41.47142857|
+|1.28|88|2903|32.98863636|
+|2.56|126|2903|23.03968254|
+|5.12|202|2903|14.37128713|
+|10.24|351|2903|8.270655271|
+|20.48|654|2903|4.43883792|
+|40.96|1222|2903|2.375613748|
+|81.92|2399|2903|1.210087536|
 
 ## dot(csr, rsp) vs dot(csr, dense) Peak Memory consumption Comparison
 * rhs_density is the same as lhs_density
