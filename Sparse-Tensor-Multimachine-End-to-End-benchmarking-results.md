@@ -4,7 +4,7 @@ We tried distributed training for upto 16 workers for multiple combinations of b
 
 # Phase2 Summary
 
-In the second phase, we try to dig into our bottlenecks for dist_async to try and get better speedups. We try to benchmark the 
+In the second phase, we try to dig into our bottlenecks for dist_async to try and get better speedups. We try to benchmark the communication costs and find out that we get much worse than ideal speedups for more than 4 machines. Therefore, we proceeded to run the benchmarks with communication cost only with the row_sparse_pull 
 
 ## Dataset
 
