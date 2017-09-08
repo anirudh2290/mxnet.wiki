@@ -8,7 +8,7 @@ In the second phase, we tried to dig into our bottlenecks for dist_async to try 
 
 # Phase3 Summary
 
-Haibin worked on adding parallel mem copy to the kvstore server. The costs corresponding to this need to be measured. He also found out that the next bottleneck was the unique operation in kvstore which took more time than row_sparse_pull. He suggested that this should be the next point of optimiziation
+Haibin worked on adding parallel in-memory copy to the kvstore server. The costs corresponding to this need to be measured. He also found out that the next bottleneck was the unique operation in kvstore which took more time than row_sparse_pull. He suggested that this should be the next point of optimiziation
 
 
 ## Dataset
