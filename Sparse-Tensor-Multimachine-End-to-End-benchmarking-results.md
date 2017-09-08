@@ -4,7 +4,12 @@ We tried distributed training for upto 16 workers for multiple combinations of b
 
 # Phase2 Summary
 
-In the second phase, we try to dig into our bottlenecks for dist_async to try and get better speedups. We try to benchmark the communication costs and find out that we get much worse than ideal speedups for more than 4 machines. Therefore, we proceeded to run the benchmarks with communication cost only with the row_sparse_pull 
+In the second phase, we tried to dig into our bottlenecks for dist_async to try and get better speedups. We tried to benchmark the communication costs and found out that we get much worse than ideal speedups for more than 4 machines. Therefore, we obtained communication costs with the dummy iterator. This still didnt help much. Therefore, we obtained communication_costs with only row_sparse_pull. This didnt give us much of a difference. Post this, we skipped the in memory buffer copies by commenting out specific sections of the code and found out that this gave us ideal speedup. Therefore, the next phase was to improve the in memory buffer copy step.
+
+# Phase3 Summary
+
+Haibin worked on adding parallel mem copy to the kvstore server. The costs corresponding to this need to be measured. He also found out that the next bottleneck was the unique operation in kvstore which took more time than row_sparse_pull. He suggested that this should be the next point of optimiziation
+
 
 ## Dataset
 
