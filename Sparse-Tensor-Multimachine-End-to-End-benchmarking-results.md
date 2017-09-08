@@ -309,6 +309,9 @@ Haibin worked on adding parallel in-memory copy to the kvstore server. The costs
 
 #### Multiple Machine (One Machine Per worker) (Communication cost only with row_sparse_pull - In memory buffer copy parallelized)
 ##### kdda
+
+|device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |cpu/36 cores|1|1.691290802|1|1.691290802||||||||||||||||
 |cpu/36 cores|2|1.550919096|1.090508723|1.545888265|1.555949926|||||||||||||||
 |cpu/36 cores|4|1.605597317|1.053371717|1.530684948|1.59177502|1.629277309|1.670651992|||||||||||||
