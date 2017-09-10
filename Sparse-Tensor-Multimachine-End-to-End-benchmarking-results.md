@@ -332,6 +332,8 @@ Haibin worked on adding parallel in-memory copy to the kvstore server. The costs
 
 ### End to End Benchmarking before parallel memcopy
 
+* Dataset = kdda, batch_size = 4096, output_dim = 8
+
 |device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |cpu/36 cores|1|11.05865611|1|11.05865611||||||||||||||||||
