@@ -189,8 +189,8 @@ Haibin worked on adding parallel in-memory copy to the kvstore server. The costs
 ### Criteo dataset (Dist async mode)
 #### batch_size = 4096, output_dim = 32
 
-|device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|device|num_workers| Median runtime of workers | Median speedup | Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |cpu/32 cores|1|5.558195114|1|5.558195114|1|5.558195114||||||||||||||||
 |cpu/32 cores|2|3.005163551|1.849548293|3.00516355|1.849548293|2.709380627|3.300946474|||||||||||||||
 |cpu/32 cores|4|1.393529356|3.988574114|1.555594563|3.573035831|1.329537511|1.367414117|1.419644594|2.105782032|||||||||||||
