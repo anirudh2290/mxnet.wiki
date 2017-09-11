@@ -332,7 +332,7 @@ Haibin worked on adding parallel in-memory copy to the kvstore server. The costs
 
 ### End to End Benchmarking before parallel memcopy
 
-* Dataset = kdda, batch_size = 4096, output_dim = 4
+* Dataset = kdda, batch_size = 4096, output_dim = 4, Using commit = 62e6d2f99df23e601508142004124cb1ddc5ffaf
 
 |device|num_workers| Median runtime of workers | Median speedup | Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -342,6 +342,8 @@ Haibin worked on adding parallel in-memory copy to the kvstore server. The costs
 |cpu/36 cores|8|1.244529658|8.686088142|1.2559571|8.607056963|1.270768113|1.271538284|1.211641232|1.351225482|1.22487749|1.258635494|1.228546884|1.230423821|||||||||
 |cpu/36 cores|12|0.905776739|11.9346124|0.910006812|11.87913558|0.90803353|0.833888345|0.869758685|0.970388359|0.883880324|0.918662416|0.903519948|0.941880782|0.880035241|0.875580019|0.961144474|0.973309623|||||
 |cpu/36 cores|16|0.744343612|14.52298928|0.764511552|14.13987045|0.740899536|0.996802251|0.80997369|0.728021463|0.796511412|0.770342906|0.746585051|0.742102173|0.718044625|0.704032103|0.709879319|0.739800453|0.724228011|0.748659902|0.753863308|0.80243863|
+
+### End to End Benchmarking after parallel memcopy
 
 * Dataset = kdda, batch_size = 4096, output_dim = 4, Using latest commit = 2abee10abd8e87a1247c634f9a7a447cc94738c9
 
