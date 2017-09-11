@@ -332,23 +332,10 @@ Haibin worked on adding parallel in-memory copy to the kvstore server. The costs
 
 ### End to End Benchmarking before parallel memcopy
 
-* Dataset = kdda, batch_size = 4096, output_dim = 8
+* Dataset = kdda, batch_size = 4096, output_dim = 4
 
-|device|num_workers|Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
+|device|num_workers| Median runtime of workers | Median speedup | Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|cpu/36 cores|1|11.05865611|1|11.05865611||||||||||||||||||
-|cpu/36 cores|2|5.291474117|2.089900822|5.481210232|5.101738003|||||||||||||||||
-|cpu/36 cores|4|2.843857063|3.888611792|2.803899235|3.180101315|2.760001262|2.63142644|||||||||||||||
-|cpu/36 cores|8|1.380177395|8.012488937|1.351835039|1.331811719|1.463174105|1.333663861|1.389918804|1.339204338|1.387468656|1.44434264|||||||||||
-|cpu/36 cores|12|1.039102874|10.64250363|1.020176411|1.146292978|0.982801782|0.999320798|1.07338855|1.018493546|1.04913942|1.054365238|0.981513156|1.151107338|1.011186229|0.981449048|||||||
-|cpu/36 cores|16|0.967578002|11.42921406|1.41779187|1.232721912|0.888425456|0.850541459|0.870843755|0.959077746|0.955066548|0.984205872|0.982771979|0.995216237|0.893894646|0.862718132|0.912252585|0.85476621|0.892870241|1.015809139|0.866608779|0.980821477|
-
-### End to End Benchmarking after parallel memcopy
-
-* Dataset = kdda, batch_size = 4096, output_dim = 8, Using latest commit = 2abee10abd8e87a1247c634f9a7a447cc94738c9
-
-|device|num_workers|Median runtime for worker| Median Speedup |Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |cpu/36 cores|1|10.8100943|1|10.8100943|1|10.8100943||||||||||||||||
 |cpu/36 cores|2|4.674254855|2.312688254|4.674254855|2.312688255|4.671299669|4.67721004|||||||||||||||
 |cpu/36 cores|4|2.400920961|4.502478205|2.420974824|4.465182453|2.394145966|2.573437903|2.308619473|2.407695956|||||||||||||
