@@ -1,12 +1,12 @@
-# Phase1 Summary
+# Phase1
 
 We tried distributed training for upto 16 workers for multiple combinations of batch_size and output_dim in the modes dist_sync and dist_async. The dist_async seems to scale much better compared to dist_sync and we get almost linear speedups. Dist_sync doesn't give linear speedup for more than 2 machines in most cases. For dist_async, we are able to get close to linear speedup upto 8 machines for the combination of batch_size and output_dim tested below. For more details please take a look at the dist_sync and dist_async data below.
 
-# Phase2 Summary
+# Phase2
 
 In the second phase, we tried to dig into our bottlenecks for dist_async to try and get better speedups. We tried to benchmark the communication costs and found out that we get much worse than ideal speedups for more than 4 machines. Therefore, we obtained communication costs with the dummy iterator. This still didnt help much. Therefore, we obtained communication_costs with only row_sparse_pull. This didnt give us much of a difference. Post this, we skipped the in memory buffer copies by commenting out specific sections of the code and found out that this gave us ideal speedup. Therefore, the next phase was to improve the in memory buffer copy step.
 
-# Phase3 Summary
+# Phase3
 
 Haibin worked on adding parallel in-memory copy to the kvstore server.He also found out that the next bottleneck was the unique operation in kvstore which took more time than row_sparse_pull. He suggested that this should be the next point of optimiziation. We realized that parallel in-memory changes did not really make a difference to the speedup. As you can see below for before parallel memory in copy and after parallel in memory copy, the speedup are almost the same for kdda and much better for avazu before parallel in memory copy. If you observe closely you will see that the dist_async numbers in the before parallel in memory copy are also much better than the same experiment done much previously. This suggests that either there was something wrong with the cluster that parallel in memory copy was done on or some of the code changes related to dist kvstore or sparse really improved the performance.
 
