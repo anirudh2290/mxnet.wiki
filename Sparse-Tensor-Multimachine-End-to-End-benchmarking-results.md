@@ -2,6 +2,6 @@
 
 The final results are here: . The conclusion is that for Sparse dist_async scales much better than dist_sync for increasing number of machines. We get an average runtime/worker speedup of ___ for kdda, ___ for avazu and ___ for criteo. We tried to parallelize in memory buffer copies on the server and worker side but our experiments show that the changes didn't give us a performance gain. You can compare the before and after parallel mem copy results here: 
 
-1. (Phase1)[https://github.com/anirudh2290/mxnet/wiki/Sparse-Tensor-Multimachine-End-to-End-benchmarking---Phase-1]
+1. [Phase1](https://github.com/anirudh2290/mxnet/wiki/Sparse-Tensor-Multimachine-End-to-End-benchmarking---Phase-1)
 2. (Phase2)[https://github.com/anirudh2290/mxnet/wiki/Sparse-Tensor-Multimachine-End-to-End-benchmarking-Phase-2]
 3. (Phase3)[https://github.com/anirudh2290/mxnet/wiki/Sparse-Tensor-Multimachine-End-to-End-benchmarking-Phase-3]
