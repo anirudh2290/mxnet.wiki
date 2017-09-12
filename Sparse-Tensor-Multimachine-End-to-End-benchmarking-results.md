@@ -1,3 +1,7 @@
+# Summary
+
+The final results are here: . The conclusion is that for Sparse dist_async scales much better than dist_sync for increasing number of machines. We get an average runtime/worker speedup of ___ for kdda, ___ for avazu and ___ for criteo. We tried to parallelize in memory buffer copies on the server and worker side but our experiments show that the changes didn't give us a performance gain. You can compare the before and after parallel mem copy results here: 
+
 # Phase1
 
 We tried distributed training for upto 16 workers for multiple combinations of batch_size and output_dim in the modes dist_sync and dist_async. The dist_async seems to scale much better compared to dist_sync and we get almost linear speedups. Dist_sync doesn't give linear speedup for more than 2 machines in most cases. For dist_async, we are able to get close to linear speedup upto 8 machines for the combination of batch_size and output_dim tested below. For more details please take a look at the dist_sync and dist_async data below.
