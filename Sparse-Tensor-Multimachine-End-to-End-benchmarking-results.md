@@ -6,7 +6,7 @@
 
 # Terminology
 
-* Average runtime/worker: This is equal to (Average cost per epoch for each worker) / (Total Workers)
+* Average runtime/worker: This is equal to (Average cost per epoch for each worker / Total Workers)
 * rwi: Average cost per epoch for worker i
 * Average runtime for a worker: Average cost per epoch for that worker
 
