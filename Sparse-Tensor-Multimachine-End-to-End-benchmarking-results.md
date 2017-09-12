@@ -354,7 +354,7 @@ Haibin worked on adding parallel in-memory copy to the kvstore server. The costs
 |cpu/36 cores|12|0.991097662|11.28300464|0.983977881|11.36464522|1.007017983|0.943288353|0.941707955|1.00266944|1.044589652|0.988438686|1.008573241|0.972048998|1.019834598|0.993756639|0.979621914|0.90618711|||||
 |cpu/36 cores|16|0.870921665|12.83991428|0.895537906|12.48697509|0.838698202|1.150856574|0.849731419|0.87013838|1.042733855|0.828360875|0.871704949|0.805195888|0.872639179|0.876280944|0.793756141|0.84084728|0.939271132|0.804639763|0.988570362|0.955181546|
 
-* Dataset = avazu, batch_size = 32784, output_dim = 1024, Using latest commit = 2abee10abd8e87a1247c634f9a7a447cc94738c9
+* Dataset = avazu, batch_size = 32784, output_dim = 1024, Using commit = 62e6d2f99df23e601508142004124cb1ddc5ffaf
 
 |device|num_workers| Median runtime of workers | Median speedup | Average runtime/worker|Speedup|rw0|rw1|rw2|rw3|rw4|rw5|rw6|rw7|rw8|rw9|rw10|rw11|rw12|rw13|rw14|rw15|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
