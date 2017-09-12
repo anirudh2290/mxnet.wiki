@@ -1,3 +1,8 @@
+# Setup
+
+1 Master, 16 Workers Cluster Launched using CFN Template.
+Instance type: c4.8xlarge
+
 # Summary
 
 The final results are here: . The conclusion is that for Sparse dist_async scales much better than dist_sync for increasing number of machines. We get an average runtime/worker speedup of ___ for kdda, ___ for avazu and ___ for criteo. We tried to parallelize in memory buffer copies on the server and worker side but our experiments show that the changes didn't give us a performance gain. You can compare the before and after parallel mem copy results here: 
