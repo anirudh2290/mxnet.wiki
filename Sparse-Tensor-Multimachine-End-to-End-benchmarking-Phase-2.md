@@ -1,7 +1,7 @@
-= Summary = 
+# Summary
 In the second phase, we tried to dig into our bottlenecks for dist_async to try and get better speedups. We tried to benchmark the communication costs and found out that we get much worse than ideal speedups for more than 4 machines. Therefore, we obtained communication costs with the dummy iterator. This still didnt help much. Therefore, we obtained communication_costs with only row_sparse_pull. This didnt give us much of a difference. Post this, we skipped the in memory buffer copies by commenting out specific sections of the code and found out that this gave us ideal speedup. Therefore, the next phase was to improve the in memory buffer copy step.
 
-### Cost Bifurcation
+# Cost Bifurcation
 #### Single Machine, IO Cost, Compute Cost, kvstore = None
 | device | num_workers | io cost | compute cost | dataset |
 | --- |  --- | --- | --- | --- |
