@@ -1,7 +1,7 @@
 # Setup
 
-1 Master, 16 Workers Cluster Launched using CFN Template.
-Instance type: c4.8xlarge
+* 1 Master, 16 Workers Cluster Launched using CFN Template.
+* Instance type: c4.8xlarge
 
 # Summary
 
