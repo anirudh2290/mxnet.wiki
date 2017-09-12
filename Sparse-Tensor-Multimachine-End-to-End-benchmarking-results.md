@@ -1,7 +1,12 @@
 # Setup
 
-* 1 Master, 16 Workers Cluster Launched using CFN Template.
+* 1 Master, 16 Workers Cluster Launched using CFN Template and EFS
 * Instance type: c4.8xlarge
+* AMI Used: ami-153b1b70 (Amazon Linux AMI)
+
+# Terminology
+
+
 
 # Summary
 
