@@ -6,7 +6,7 @@
 
 # Terminology
 
-
+* Average runtime/worker : This is equal to (Average cost per epoch for each worker) / (Total Workers)
 
 # Summary
 
