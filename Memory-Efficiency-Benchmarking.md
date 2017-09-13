@@ -1,3 +1,9 @@
+## Setup
+
+Instance: c4.xlarge
+AMI: ami-153b1b70 (Amazon Linux AMI)
+Command used: valgrind --tool=massif --max-snapshots=10 --depth=1 python /myEFSvolume/sparse_jun/benchmark/python/sparse/independent_dot.py --num-omp-threads 4 --batch-size 128 --feature-dim 1000000 --output-dim 256 --arraytype sparse --density 0.0001
+
 ## Summary
 
 When we compare only storage for the sparse vs dense ndarray, we can see that we consume lesser peak memory for densities close to 10.24%(CSR). For RSP, we consume lesser peak memory for density upto 81.92%. (Note that the meaning of density for CSR is different from density of RSP. Please see below for explanation). We can also see that for dot operators we see significant memory savings for sparse data. For a density of 0.01% which is close to the density for real world datasets like kdda, avazu and criteo, we see that dot(csr, rsp) memory consumption is 65 times lesser compared to dot(dense, dense), and 30 times lesser compared to dot(csr, dense). 
