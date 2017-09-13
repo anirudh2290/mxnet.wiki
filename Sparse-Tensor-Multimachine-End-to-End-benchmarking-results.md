@@ -12,9 +12,12 @@
 
 # Summary
 
-The final results are provided [here](https://github.com/anirudh2290/mxnet/wiki/Sparse-Tensor-Multimachine-End-to-End-benchmarking-Phase-3#end-to-end-benchmarking-before-parallel-memcopy). The conclusion is that for sparse distributed training for real world datasets, dist_async scales much better than dist_sync. We get an average runtime/worker speedup of ___ for kdda, ___ for avazu and ___ for criteo. We tried to parallelize in memory buffer copies on the server and worker side but our experiments show that the changes didn't give us a performance gain. 
-You can find the results of experiments related to parallel in memory copy [here](https://github.com/anirudh2290/mxnet/wiki/Sparse-Tensor-Multimachine-End-to-End-benchmarking-Phase-3)
-We also noticed that there is a variance among different runs for our runtime and speedup. You can find the mean, median and variance for our data here: ____. 
+* The final results are provided [here](https://github.com/anirudh2290/mxnet/wiki/Sparse-Tensor-Multimachine-End-to-End-benchmarking-Phase-3#end-to-end-benchmarking-before-parallel-memcopy). The conclusion is that for sparse distributed training on real world datasets, dist_async scales much better than dist_sync. 
+
+* We get speedup of 13.28 for kdda, 13.23 for avazu and 8.74 for criteo for 16 workers. We get speedup of 13.25 for kdda, 13.79 for avazu and 8.88 for criteo for 16 workers. 
+
+* We tried to parallelize in memory buffer copies on the server and worker side but our experiments show that the changes didn't give us a performance gain.  You can find the results of experiments related to parallel in memory copy [here](https://github.com/anirudh2290/mxnet/wiki/Sparse-Tensor-Multimachine-End-to-End-benchmarking-Phase-3)
+* We also noticed that there is a variance among different runs for our runtime and speedup. You can find the mean, median and variance for our data [here](https://github.com/anirudh2290/mxnet/wiki/Speedup---Mean,-Median-and-Variance). 
 
 For additional information on each of the phases for benchmarking and data, please see below:
 
