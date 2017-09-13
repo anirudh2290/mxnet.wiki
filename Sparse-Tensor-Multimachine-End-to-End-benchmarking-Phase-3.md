@@ -1,6 +1,10 @@
 # Summary 
 
-Haibin worked on adding parallel in-memory copy to the kvstore server.He also found out that the next bottleneck was the unique operation in kvstore which took more time than row_sparse_pull. He suggested that this should be the next point of optimiziation. We realized that parallel in-memory changes did not really make a difference to the speedup. As you can see below for before parallel memory in copy and after parallel in memory copy, the speedup are almost the same for kdda and much better for avazu before parallel in memory copy. If you observe closely you will see that the dist_async numbers in the before parallel in memory copy are also much better than the same experiment done much previously. This suggests that either there was something wrong with the cluster that parallel in memory copy was done on or some of the code changes related to dist kvstore or sparse really improved the performance.
+* Haibin worked on adding parallel in-memory copy to the kvstore server.He also found out that the next bottleneck was the unique operation in kvstore which took more time than row_sparse_pull. He suggested that this should be the next point of optimiziation. 
+
+* We realized that parallel in-memory changes did not really make a difference to the speedup. As you can see below for before parallel memory in copy and after parallel in memory copy, the speedup are almost the same for kdda and much better for avazu before parallel in memory copy. 
+
+* If you observe closely you will see that the dist_async numbers in the before parallel in memory copy are also much better than the same experiment done previously (here)[]. This suggests that either there was something wrong with the cluster that parallel in memory copy was done on or some of the code changes related to dist kvstore or sparse really improved the performance.
 
 # End to End Benchmarking before parallel memcopy
 
