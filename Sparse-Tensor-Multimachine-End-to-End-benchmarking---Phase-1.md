@@ -4,7 +4,7 @@
 
 * The dist_async seems to scale much better compared to dist_sync and we get almost linear speedups. Dist_sync doesn't give linear speedup for more than 2 machines in most cases. 
 
-*For dist_async, we are able to get close to linear speedup upto 8 machines for the combination of batch_size and output_dim tested below. For more details please take a look at the dist_sync and dist_async data below.
+* For dist_async, we are able to get close to linear speedup upto 8 machines for the combination of batch_size and output_dim tested below. For more details please take a look at the dist_sync and dist_async data below.
 
 ## Dataset
 
