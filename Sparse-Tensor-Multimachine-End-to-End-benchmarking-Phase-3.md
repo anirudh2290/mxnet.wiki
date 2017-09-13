@@ -4,7 +4,7 @@
 
 * We realized that parallel in-memory changes did not really make a difference to the speedup. As you can see below for before parallel memory in copy and after parallel in memory copy, the speedup are almost the same for kdda and much better for avazu before parallel in memory copy. 
 
-* If you observe closely you will see that the dist_async numbers in the before parallel in memory copy are also much better than the same experiment done previously (here)[]. This suggests that either there was something wrong with the cluster that parallel in memory copy was done on or some of the code changes related to dist kvstore or sparse really improved the performance.
+* If you observe closely you will see that the dist_async numbers in the before parallel in memory copy are also much better than the same experiment done previously (here)[https://github.com/anirudh2290/mxnet/wiki/Sparse-Tensor-Multimachine-End-to-End-benchmarking---Phase-1#avazu-dataset-dist-async-mode], (here)[] and (here)[]. This suggests that either there was something wrong with the cluster that parallel in memory copy was done on or some of the code changes related to dist kvstore or sparse really improved the performance.
 
 # End to End Benchmarking before parallel memcopy
 
