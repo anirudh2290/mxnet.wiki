@@ -1,3 +1,7 @@
+## Summary
+
+When we compare only storage for the sparse vs dense ndarray, we can see that we consume lesser peak memory for densities close to 10.24%(CSR). For RSP, we consume lesser peak memory for density upto 81.92%. (Note that the meaning of density for CSR is different from density of RSP. Please see below for explanation). We can also see that for dot operators we see significant memory savings for sparse data. For a density of 0.01% which is close to the density for real world datasets like kdda, avazu and criteo, we see that dot(csr, rsp) memory consumption is 65 times lesser compared to dot(dense, dense), and 30 times lesser compared to dot(csr, dense). 
+
 ## CSR vs Dense Storage Comparison
 
 **Dimensions: 128 * 1M**
