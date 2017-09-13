@@ -1,10 +1,9 @@
 ## Summary
 
-For kdda dataset, The speedup is highest for dot(csr, default), followed by dot(csr, rsp) followed by dot(csr^T, default).
-The same pattern can be observed for avazu and criteo datasets. The dot(csr^T, default) is much slower than the other two
-operations with about orders of magnitude or two difference in speedup.
-For the synthetic datasets, as we keep increasing density the speedup keeps decreasing for dot(csr, default). The same pattern can be observed for
-the other two operations dot(csr^T, default) and dot(csr, rsp). We see a linear speedup with decreasing density for synthetic datasets of uniform distribution for dot(csr, default).
+* For kdda dataset, The speedup is highest for dot(csr, default), followed by dot(csr, rsp) followed by dot(csr^T, default). The same pattern can be observed for avazu and criteo datasets. 
+* The dot(csr^T, default) is much slower than the other two operations with about orders of magnitude or two difference in speedup.
+* For the synthetic datasets, as we keep increasing density the speedup keeps decreasing for dot(csr, default). The same pattern can be observed for the other two operations dot(csr^T, default) and dot(csr, rsp).
+* We see a linear speedup with decreasing density for synthetic datasets of uniform distribution for dot(csr, default).
 
 ### Uniform Distribution
 
