@@ -1,8 +1,8 @@
 ## Setup
 
-Instance: c4.xlarge
-AMI: ami-153b1b70 (Amazon Linux AMI)
-Command used: valgrind --tool=massif --max-snapshots=10 --depth=1 python /myEFSvolume/sparse_jun/benchmark/python/sparse/independent_dot.py --num-omp-threads 4 --batch-size 128 --feature-dim 1000000 --output-dim 256 --arraytype sparse --density 0.0001
+* Instance: c4.xlarge
+* AMI: ami-153b1b70 (Amazon Linux AMI)
+* Command used: valgrind --tool=massif --max-snapshots=10 --depth=1 python /myEFSvolume/sparse_jun/benchmark/python/sparse/independent_dot.py --num-omp-threads 4 --batch-size 128 --feature-dim 1000000 --output-dim 256 --arraytype sparse --density 0.0001
 
 ## Summary
 
