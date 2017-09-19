@@ -53,6 +53,18 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 ### CPU Utilization - 5 minute metrics
 ![cloudwatch_cpu_utilization](https://user-images.githubusercontent.com/1522319/30569841-0c4e3666-9c92-11e7-925e-88d3a318d1fa.png)
 
+## Single worker , No kvstore, stdev over multiple runs, p2.16xlarge
+* commit: 065adb3702c110af7b537799be3ec9c16c27a72b
+* ami_id: ami-153b1b70
+
+|MEAN|MEDIAN|STDEV|run1|run2|run3|run4|run5|run6|run7|run8|run9|run10|run11|run12|run13|run14|run15|run16|run17|run18|run19|run20|
+|103.7148788|102.4252745|8.961780197|99.60676599|109.434798|101.88309|120.3567121|107.6525559|108.2563069|116.9756589|111.462631|97.47674894|115.879812|97.04634619|99.36736608|103.8994899|93.96103001|96.05171013|102.967459|114.926224|93.58646989|93.31584692|90.19055486|
+|10.37148788|10.24252745|0.89617802|9.960676599|10.9434798|10.188309|12.03567121|10.76525559|10.82563069|11.69756589|11.1462631|9.747674894|11.5879812|9.704634619|9.936736608|10.38994899|9.396103001|9.605171013|10.2967459|11.4926224|9.358646989|9.331584692|9.019055486|
+
+### Histogram plotted over normal distribution
+
+![distribution_histogram_p2](https://user-images.githubusercontent.com/1522319/30617903-0c8c47c4-9d4d-11e7-8b52-b0df7b677405.png)
+
 ## Multiple Machine Distributed Training, Network In and Out Bytes
 * commit: 065adb3702c110af7b537799be3ec9c16c27a72b
 * ami_id: ami-153b1b70
