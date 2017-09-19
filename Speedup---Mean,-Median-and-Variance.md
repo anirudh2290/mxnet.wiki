@@ -38,7 +38,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 |8.813695252|8.2083532|8.22330561|8.415118021|8.22330561|0.119203751|
 |9.012149119|8.887089298|8.33272719|8.743988536|8.887089298|0.130761911|
 
-## Single worker , No kvstore, stdev over multiple runs
+## Single worker , No kvstore, stdev over multiple runs, c4.8xlarge
 * commit: 065adb3702c110af7b537799be3ec9c16c27a72b
 * ami_id: ami-153b1b70
 
