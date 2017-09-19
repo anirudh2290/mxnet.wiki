@@ -40,6 +40,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 
 ## Single worker , No kvstore, stdev over multiple runs
 * commit: 065adb3702c110af7b537799be3ec9c16c27a72b
+* ami_id: ami-153b1b70
 
 |mean|median|STDEV|run1|run2|run3|run4|run5|run6|run7|run8|run9|run10|run11|run12|run13|run14|run15|run16|run17|run18|run19|run20|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -53,6 +54,8 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 ![cloudwatch_cpu_utilization](https://user-images.githubusercontent.com/1522319/30569841-0c4e3666-9c92-11e7-925e-88d3a318d1fa.png)
 
 ## Multiple Machine Distributed Training, Network In and Out Bytes
+* commit: 065adb3702c110af7b537799be3ec9c16c27a72b
+* ami_id: ami-153b1b70
 
 ![networkinandoutbytes](https://user-images.githubusercontent.com/1522319/30607226-20b650e2-9d29-11e7-8a12-2b48039db744.png)
 
