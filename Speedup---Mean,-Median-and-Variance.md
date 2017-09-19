@@ -48,3 +48,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 ### CPU Utilization - 5 minute metrics
 ![cloudwatch_cpu_utilization](https://user-images.githubusercontent.com/1522319/30569841-0c4e3666-9c92-11e7-925e-88d3a318d1fa.png)
 
+## Multiple Machine Distributed Training, Network In and Out Bytes
+
+![networkinandoutbytes](https://user-images.githubusercontent.com/1522319/30607226-20b650e2-9d29-11e7-8a12-2b48039db744.png)
+
