@@ -66,7 +66,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 
 ![distribution_histogram_p2](https://user-images.githubusercontent.com/1522319/30617903-0c8c47c4-9d4d-11e7-8b52-b0df7b677405.png)
 
-## Single worker , No kvstore, stdev over multiple runs, p2.16xlarge
+## Single worker , No kvstore, stdev over multiple runs, p2.16xlarge - dummy iterator
 * commit: 065adb3702c110af7b537799be3ec9c16c27a72b
 * ami_id: ami-153b1b70
 
@@ -74,6 +74,10 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |99.87567384|100.057444|7.806471846|99.4253149|88.33277392|93.4163661|105.181865|100.047286|100.150898|93.66345716|98.40615606|90.87289882|106.6004598|94.652004|117.431041|100.0676019|107.7228179|103.033324|107.104408|90.00606108|107.947479|88.19029307|105.2609711|
 |9.987567384|10.0057444|0.780647185|9.94253149|8.833277392|9.34163661|10.5181865|10.0047286|10.0150898|9.366345716|9.840615606|9.087289882|10.66004598|9.4652004|11.7431041|10.00676019|10.77228179|10.3033324|10.7104408|9.000606108|10.7947479|8.819029307|10.52609711|
+
+### Histogram plotted over normal distribution
+
+![distribution_histogram_p2_dummy](https://user-images.githubusercontent.com/1522319/30618931-890b9ecc-9d51-11e7-8350-3d65f65a3df1.png)
 
 ## Multiple Machine Distributed Training, Network In and Out Bytes
 * commit: 065adb3702c110af7b537799be3ec9c16c27a72b
