@@ -1,6 +1,9 @@
 # Summary
 
+* commit: 065adb3702c110af7b537799be3ec9c16c27a72b
+
 As you can observe from the data there is a lot of variance in speedup as we go to 12 and 16 machines. Also this data only depicts variance from 3 runs and we see more variance in speedups of criteo and kdda in practice.
+
 
 ## avazu
 
@@ -36,6 +39,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 |9.012149119|8.887089298|8.33272719|8.743988536|8.887089298|0.130761911|
 
 ## Single worker , No kvstore, stdev over multiple runs
+* commit: 065adb3702c110af7b537799be3ec9c16c27a72b
 
 |mean|median|STDEV|run1|run2|run3|run4|run5|run6|run7|run8|run9|run10|run11|run12|run13|run14|run15|run16|run17|run18|run19|run20|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
