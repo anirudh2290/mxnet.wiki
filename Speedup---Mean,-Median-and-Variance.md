@@ -45,6 +45,6 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 ### Histogram plotted over normal distribution
 ![distribution_histogram](https://user-images.githubusercontent.com/1522319/30569838-0505397c-9c92-11e7-912c-034438ca0194.png)
 
-### CPU Utilization
+### CPU Utilization - 5 minute metrics
 ![cloudwatch_cpu_utilization](https://user-images.githubusercontent.com/1522319/30569841-0c4e3666-9c92-11e7-925e-88d3a318d1fa.png)
 
