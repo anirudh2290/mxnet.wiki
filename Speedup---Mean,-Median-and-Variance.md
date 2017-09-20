@@ -18,7 +18,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 
 ## kdda
 
-|NUM_WORKERS|RUN1|RUN2|RUN3|MEAN|MEDIAN|VARIANCE|
+|NUM_WORKERS|RUN1(SPEEDUP)|RUN2(SPEEDUP)|RUN3(SPEEDUP)|MEAN OF RUNS|MEDIAN OF RUNS|VARIANCE OF RUNS|
 |---|---|---|---|---|---|---|
 |1|1|1|1|1|1|0|
 |2|2.13489875|2.039834031|2.324473454|2.166402078|2.13489875|0.020999245|
@@ -29,7 +29,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 
 ## criteo
 
-|NUM_WORKERS|RUN1|RUN2|RUN3|MEAN|MEDIAN|VARIANCE|
+|NUM_WORKERS|RUN1(SPEEDUP)|RUN2(SPEEDUP)|RUN3(SPEEDUP)|MEAN OF RUNS|MEDIAN OF RUNS|VARIANCE OF RUNS|
 |---|---|---|---|---|---|---|
 |1|1|1|1|1|1|0|
 |2|2.315092208|2.144489125|2.19803845|2.219206594|2.19803845|0.007612421|
