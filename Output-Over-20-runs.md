@@ -75,3 +75,7 @@
 
 * Mean total cost among all workers - 21.71
 * Speedup - 203/21.71 = 9.35
+
+# criteo, commit = 065adb3702c110af7b537799be3ec9c16c27a72b, ami-id: ami-153b1b70, instance-type: c4.8xlarge, Network Bandwidth Utilization
+
+![criteo_network_bandwidth_utilization](https://user-images.githubusercontent.com/1522319/30670920-4e54c0ec-9e19-11e7-96b7-7006e1cb8088.png)
