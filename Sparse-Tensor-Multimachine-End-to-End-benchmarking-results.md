@@ -27,4 +27,4 @@ For additional information on each of the phases, please see below:
 
 # Experiment Details
 
-The experiment is a single layer linear regression model with softmax output. 
+The experiment is a single layer linear regression model with softmax output. This is the script that we are running : https://github.com/apache/incubator-mxnet/blob/master/benchmark/python/sparse/sparse_end2end.py 
