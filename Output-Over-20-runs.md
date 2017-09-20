@@ -1,4 +1,6 @@
-# avazu, commit = 065adb3702c110af7b537799be3ec9c16c27a72b, 1 worker
+# avazu, commit = 065adb3702c110af7b537799be3ec9c16c27a72b, ami-id: ami-153b1b70, instance-type: c4.8xlarge
+
+## 1 worker
 
 ||WORKER0|
 |---|---|
