@@ -8,6 +8,8 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 
 ## avazu
 
+* batch_size = 32784, output_dim = 1024, num_epochs = 10
+
 |NUM_WORKERS|RUN1(SPEEDUP)|RUN2(SPEEDUP)|RUN3(SPEEDUP)|MEAN OF RUNS|MEDIAN OF RUNS|VARIANCE OF RUNS|
 |---|---|---|---|---|---|---|
 |1|1|1|1|1|1|0|
@@ -19,6 +21,8 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 
 ## kdda
 
+* batch_size = 4096, output_dim = 8, num_epochs = 10
+
 |NUM_WORKERS|RUN1(SPEEDUP)|RUN2(SPEEDUP)|RUN3(SPEEDUP)|MEAN OF RUNS|MEDIAN OF RUNS|VARIANCE OF RUNS|
 |---|---|---|---|---|---|---|
 |1|1|1|1|1|1|0|
@@ -29,6 +33,8 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 |16|12.48697509|13.25883681|14.0967599|13.28085727|13.25883681|0.648215459|
 
 ## criteo
+
+* batch_size = 4096, output_dim = 32, num_epochs = 10
 
 |NUM_WORKERS|RUN1(SPEEDUP)|RUN2(SPEEDUP)|RUN3(SPEEDUP)|MEAN OF RUNS|MEDIAN OF RUNS|VARIANCE OF RUNS|
 |---|---|---|---|---|---|---|
