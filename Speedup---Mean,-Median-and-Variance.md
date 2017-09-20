@@ -56,6 +56,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 ## Single worker , No kvstore, stdev over multiple runs, p2.16xlarge
 * commit: 065adb3702c110af7b537799be3ec9c16c27a72b
 * ami_id: ami-153b1b70
+* All the data in the table is in seconds
 
 |METRIC|MEAN|MEDIAN|STDEV|run1|run2|run3|run4|run5|run6|run7|run8|run9|run10|run11|run12|run13|run14|run15|run16|run17|run18|run19|run20|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -69,6 +70,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 ## Single worker , No kvstore, stdev over multiple runs, p2.16xlarge - dummy iterator
 * commit: 065adb3702c110af7b537799be3ec9c16c27a72b
 * ami_id: ami-153b1b70
+* All the data in the table is in seconds
 
 |METRIC|MEAN|MEDIAN|STDEV|run1|run2|run3|run4|run5|run6|run7|run8|run9|run10|run11|run12|run13|run14|run15|run16|run17|run18|run19|run20|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
