@@ -24,3 +24,7 @@ For additional information on each of the phases, please see below:
 * [Phase1](https://github.com/anirudh2290/mxnet/wiki/Sparse-Tensor-Multimachine-End-to-End-benchmarking---Phase-1)
 * [Phase2](https://github.com/anirudh2290/mxnet/wiki/Sparse-Tensor-Multimachine-End-to-End-benchmarking-Phase-2)
 * [Phase3](https://github.com/anirudh2290/mxnet/wiki/Sparse-Tensor-Multimachine-End-to-End-benchmarking-Phase-3)
+
+# Experiment Details
+
+The experiment is a single layer linear regression model with softmax output. 
