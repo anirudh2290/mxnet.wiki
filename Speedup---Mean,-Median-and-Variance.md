@@ -7,7 +7,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 
 ## avazu
 
-|NUM_WORKERS|RUN1|RUN2|RUN3|MEAN|MEDIAN|VARIANCE|
+|NUM_WORKERS|RUN1(SPEEDUP)|RUN2(SPEEDUP)|RUN3(SPEEDUP)|MEAN OF RUNS|MEDIAN OF RUNS|VARIANCE OF RUNS|
 |---|---|---|---|---|---|---|
 |1|1|1|1|1|1|0|
 |2|2.374478581|2.190074547|2.3808|2.315117709|2.374478581|0.011736834|
