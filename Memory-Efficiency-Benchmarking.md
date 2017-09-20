@@ -17,7 +17,7 @@
 **Dimensions: 128 * 1M**
 * Allocated a uniformly distributed ndarray for sparse and dense of shape (128, 1M) and compared peak memory consumption
 
-|Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
+|Density(%)|Peak Memory Consumption (Sparse) in MB | Peak Memory Consumption (Dense) in MB | Ratio of Memory Consumption |
 | --- | --- | --- | --- |
 |0.01|29|1456|50.20689655|
 |0.02|32|1456|45.5|
@@ -36,7 +36,7 @@
 * Allocated a uniformly distributed ndarray for rsp and dense of shape (1M, 256) and compared peak memory consumption
 * NOTE: for rsp density doesn't mean number of nnzs / total elements in the matrix. the density is approximately equal to the ratio of non zero rows to the total number of rows (This is because rand_ndarray tries to generate a single dimension array with shape (shape[0]) with random values between 0 and 1 and selects only those indexes from array with values less than density. This array is used as the indices array and the rest are set to zeros.  Thus the density is in most cases equal to the number of non zero rows/total rows)
 
-|Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
+|Density(%)|Peak Memory Consumption (Sparse) in MB | Peak Memory Consumption (Dense) in MB | Ratio of Memory Consumption |
 | --- | --- | --- | --- |
 |0.01|52|2903|55.82692308|
 |0.02|52|2903|55.82692308|
@@ -57,7 +57,7 @@
 * rhs_density is the same as lhs_density
 * lhs_shape = (128, 1000000) , rhs_shape = (1000000, 256)
 
-|Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
+|Density(%)|Peak Memory Consumption (Sparse) in MB | Peak Memory Consumption (Dense) in MB | Ratio of Memory Consumption |
 | --- | --- | --- | --- |
 |0.01|52|1575|30.28846154|
 |0.02|52|1575|30.28846154|
@@ -75,7 +75,7 @@
 * rhs_density is the same as lhs_density
 * lhs_shape = (128, 1000000) , rhs_shape = (1000000, 256)
 
-|Density(%)|Peak Memory Consumption (Sparse) | Peak Memory Consumption (Dense) | Ratio of Memory Consumption |
+|Density(%)|Peak Memory Consumption (Sparse) in MB | Peak Memory Consumption (Dense) in MB | Ratio of Memory Consumption |
 | --- | --- | --- | --- |
 |0.01|52|3380|65|
 |0.02|52|3380|65|
