@@ -1,7 +1,7 @@
 # Summary
 
 * commit: 065adb3702c110af7b537799be3ec9c16c27a72b
-* Here are the details of the experiment: 
+* Here are the details of the experiment: https://github.com/apache/incubator-mxnet/blob/master/benchmark/python/sparse/sparse_end2end.py
 
 As you can observe from the data there is a lot of variance in speedup as we go to 12 and 16 machines. Also this data only depicts variance from 3 runs and we see more variance in speedups of criteo and kdda in practice.
 
