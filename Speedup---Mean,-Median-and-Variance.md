@@ -8,7 +8,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 
 ## avazu
 
-* batch_size = 32784, output_dim = 1024, num_epochs = 10
+* batch_size = 32784, output_dim = 1024, num_epochs = 10, after parallel memcopy
 * Speedup here is average runtime/worker speedup. So speedup for 2 workers is average runtime per worker for 2 workers / average runtime per worker for 1 worker
 
 |NUM_WORKERS|RUN1(SPEEDUP)|RUN2(SPEEDUP)|RUN3(SPEEDUP)|MEAN OF RUNS|MEDIAN OF RUNS|VARIANCE OF RUNS|
@@ -22,7 +22,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 
 ## kdda
 
-* batch_size = 4096, output_dim = 8, num_epochs = 10
+* batch_size = 4096, output_dim = 8, num_epochs = 10, after parallel memcopy
 
 |NUM_WORKERS|RUN1(SPEEDUP)|RUN2(SPEEDUP)|RUN3(SPEEDUP)|MEAN OF RUNS|MEDIAN OF RUNS|VARIANCE OF RUNS|
 |---|---|---|---|---|---|---|
@@ -35,7 +35,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 
 ## criteo
 
-* batch_size = 4096, output_dim = 32, num_epochs = 10
+* batch_size = 4096, output_dim = 32, num_epochs = 10, after parallel memcopy
 
 |NUM_WORKERS|RUN1(SPEEDUP)|RUN2(SPEEDUP)|RUN3(SPEEDUP)|MEAN OF RUNS|MEDIAN OF RUNS|VARIANCE OF RUNS|
 |---|---|---|---|---|---|---|
