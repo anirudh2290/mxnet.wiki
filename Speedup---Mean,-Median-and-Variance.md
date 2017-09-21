@@ -46,7 +46,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 |12|8.813695252|8.2083532|8.22330561|8.415118021|8.22330561|0.119203751|
 |16|9.012149119|8.887089298|8.33272719|8.743988536|8.887089298|0.130761911|
 
-## Single worker , No kvstore, stdev over multiple runs, c4.8xlarge
+## Single worker , No kvstore, stdev over multiple runs, c4.8xlarge, kdda, batch_size: 4096, output_dim: 8
 * commit: 065adb3702c110af7b537799be3ec9c16c27a72b
 * ami_id: ami-153b1b70
 * All the data in the table is in seconds
@@ -62,7 +62,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 ### CPU Utilization - 5 minute metrics
 ![cloudwatch_cpu_utilization](https://user-images.githubusercontent.com/1522319/30569841-0c4e3666-9c92-11e7-925e-88d3a318d1fa.png)
 
-## Single worker , No kvstore, stdev over multiple runs, p2.16xlarge
+## Single worker , No kvstore, stdev over multiple runs, p2.16xlarge, kdda, batch_size: 4096, output_dim: 8
 * commit: 065adb3702c110af7b537799be3ec9c16c27a72b
 * ami_id: ami-153b1b70
 * All the data in the table is in seconds
@@ -76,7 +76,7 @@ As you can observe from the data there is a lot of variance in speedup as we go 
 
 ![distribution_histogram_p2](https://user-images.githubusercontent.com/1522319/30617903-0c8c47c4-9d4d-11e7-8b52-b0df7b677405.png)
 
-## Single worker , No kvstore, stdev over multiple runs, p2.16xlarge - dummy iterator
+## Single worker , No kvstore, stdev over multiple runs, p2.16xlarge - dummy iterator, kdda, batch_size: 4096, output_dim: 8
 * commit: 065adb3702c110af7b537799be3ec9c16c27a72b
 * ami_id: ami-153b1b70
 * All the data in the table is in seconds
