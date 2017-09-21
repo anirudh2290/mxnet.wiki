@@ -146,7 +146,7 @@
 * Average of all slowest workers in each run for 100k: 24.03
 * Average of all slowest workers in each run for 1k: 26.5
 
-# avazu, commit = 065adb3702c110af7b537799be3ec9c16c27a72b, 12 workers, bound = 1000
+# avazu, commit = 065adb3702c110af7b537799be3ec9c16c27a72b, 12 workers, bound = 1000, batch_size: 32784, output_dim: 1024
 
 ||WORKER0|WORKER1|WORKER2|WORKER3|WORKER4|WORKER5|WORKER6|WORKER7|WORKER8|WORKER9|WORKER10|WORKER11|MEAN|MEDIAN|STDEV|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
