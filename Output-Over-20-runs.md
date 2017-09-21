@@ -27,7 +27,7 @@
 
 * Mean total cost among all workers - 203
 
-# avazu, commit = 065adb3702c110af7b537799be3ec9c16c27a72b, 12 workers
+# avazu, commit = 065adb3702c110af7b537799be3ec9c16c27a72b, 12 workers, batch_size: 32784, output_dim: 1024
 
 ||WORKER0|WORKER1|WORKER2|WORKER3|WORKER4|WORKER5|WORKER6|WORKER7|WORKER8|WORKER9|WORKER10|WORKER11|MEAN|MEDIAN|STDEV|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -48,7 +48,7 @@
 * Mean total cost among all workers - 22.60
 * Speedup - 203/22.60 = 8.98 
 
-# avazu, commit = 065adb3702c110af7b537799be3ec9c16c27a72b, 16 workers
+# avazu, commit = 065adb3702c110af7b537799be3ec9c16c27a72b, 16 workers, batch_size: 32784, output_dim: 1024
 
 ||WORKER0|WORKER1|WORKER2|WORKER3|WORKER4|WORKER5|WORKER6|WORKER7|WORKER8|WORKER9|WORKER10|WORKER11|WORKER12|WORKER13|WORKER14|WORKER15|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
