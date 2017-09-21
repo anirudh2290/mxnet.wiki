@@ -163,7 +163,7 @@
 |SLOWEST. AVG. |29.41026816||||||||||||||||
 
 * Average of all slowest workers in each run for 100k: 29.52818575
-* Average of all slowest workers in each run for 1k: 24.63
+* Average of all slowest workers in each run for 1k: 29.41
 
 # criteo, commit = 065adb3702c110af7b537799be3ec9c16c27a72b, ami-id: ami-153b1b70, instance-type: c4.8xlarge, Network Bandwidth Utilization
 
