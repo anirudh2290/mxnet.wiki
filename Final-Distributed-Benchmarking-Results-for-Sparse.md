@@ -45,3 +45,5 @@ deeplearning-worker11
 
 * Therefore it will launch a server and worker process on each of the hosts. We are using a similar setup for all the experiments and thus each host which is participating in distributed training will have 1 worker and 1 server process.
 
+* The commit id used for the experiment is 065adb3702c110af7b537799be3ec9c16c27a72b.
+
