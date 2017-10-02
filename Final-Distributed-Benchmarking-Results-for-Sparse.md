@@ -49,7 +49,8 @@ deeplearning-worker11
 
 # Important Note
 
-The experiments have been performed for a commit before this PR was merged https://github.com/apache/incubator-mxnet/pull/8111. The variance in number of batches in between runs on a single worker is because of the reset call made at start before data is read leading to different num_batches for different runs. Also, the variance in worker runtimes for different workers in distributed training is because of partitioning not guaranteed to be even. (https://github.com/apache/incubator-mxnet/pull/8111/files#diff-92c0e227fde4ecdd4d0aa9ac2a5529f9R225). With the full dataset instead of the test dataset for avazu, criteo and kdda(which we have used), the partitioning should be much more even and thus should give us better speedups. 
+The experiments have been performed for a commit before the following PR was merged 
+ :: https://github.com/apache/incubator-mxnet/pull/8111. One of the factors contributing to the variance in number of batches in between runs on a single worker is the reset call made at start before one round of data iterator is finished leading to different num_batches for different runs. Also, the large variance in worker runtimes for different workers in distributed training is because of partitioning not guaranteed to be even. (https://github.com/apache/incubator-mxnet/pull/8111/files#diff-92c0e227fde4ecdd4d0aa9ac2a5529f9R225). With the full dataset instead of the test dataset for avazu, criteo and kdda(which we have used), the partitioning should be much more even and thus should give us better speedups. 
 
 # Results
 
