@@ -50,7 +50,7 @@ deeplearning-worker11
 # Important Note
 
 The experiments have been performed for a commit before the following PR was merged 
- :: https://github.com/apache/incubator-mxnet/pull/8111. One of the factors contributing to the variance in number of batches in between runs on a single worker is the reset call made at start before one round of data iterator is finished leading to different num_batches for different runs. Also, the large variance in worker runtimes for different workers in distributed training is because of partitioning not guaranteed to be even. (https://github.com/apache/incubator-mxnet/pull/8111/files#diff-92c0e227fde4ecdd4d0aa9ac2a5529f9R225). With the full dataset instead of the test dataset for avazu, criteo and kdda(which we have used), we expect the partitioning to be much more even and thus should give us better speedups. 
+ :: https://github.com/apache/incubator-mxnet/pull/8111. One of the factors contributing to the variance in number of batches in between runs on a single worker is the reset call made at start before one round of data iterator is finished leading to different num_batches for different runs. Also, the large variance in worker runtimes for different workers in distributed training is because of partitioning not guaranteed to be even. (https://github.com/apache/incubator-mxnet/pull/8111/files#diff-92c0e227fde4ecdd4d0aa9ac2a5529f9R225). See the full dataset experiment below for kdda. We still see a lot of variance among workers
 
 # Results
 
@@ -83,3 +83,24 @@ The experiments have been performed for a commit before the following PR was mer
 |4|78.78860804|4.091318841|78.78860804|31.11844766|29.74631359|30.14538327|||||||||||||
 |8|38.6655634|8.336858128|38.6655634|17.77295431|16.99732262|17.93868786|17.35414038|16.68588871|17.0220588|16.74347107|||||||||
 |16|20.69872398|15.57339075|20.69872398|16.74933181|11.99427773|12.32047569|12.54608685|12.17584972|12.66074888|12.0352035|11.99997986|11.96278872|11.72612387|11.86328058|12.02945746|11.76552521|11.72321774|12.07822296|
+
+# Full dataset experiment for kdda
+
+```
+2017-10-02 23:26:59,848 num_worker = 16, rank = 15, time cost = 305.645803928
+2017-10-02 23:27:26,296 num_worker = 16, rank = 14, time cost = 332.092835903
+2017-10-02 23:27:28,985 num_worker = 16, rank = 12, time cost = 334.780326128
+2017-10-02 23:27:29,191 num_worker = 16, rank = 13, time cost = 334.998679161
+2017-10-02 23:27:37,758 num_worker = 16, rank = 5, time cost = 343.547188997
+2017-10-02 23:27:38,366 num_worker = 16, rank = 9, time cost = 344.171431065
+2017-10-02 23:27:38,378 num_worker = 16, rank = 11, time cost = 343.63071084
+2017-10-02 23:27:42,733 num_worker = 16, rank = 8, time cost = 337.439732075
+2017-10-02 23:27:44,032 num_worker = 16, rank = 4, time cost = 349.839564085
+2017-10-02 23:27:45,662 num_worker = 16, rank = 10, time cost = 351.485404968
+2017-10-02 23:27:48,844 num_worker = 16, rank = 2, time cost = 354.654353857
+2017-10-02 23:27:50,514 num_worker = 16, rank = 3, time cost = 346.672199011
+2017-10-02 23:27:51,851 num_worker = 16, rank = 1, time cost = 357.655499935
+2017-10-02 23:28:00,448 num_worker = 16, rank = 7, time cost = 366.253351927
+2017-10-02 23:28:07,188 num_worker = 16, rank = 6, time cost = 361.332320929
+2017-10-02 23:28:09,112 num_worker = 16, rank = 0, time cost = 374.920572042
+```
