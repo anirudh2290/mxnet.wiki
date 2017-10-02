@@ -50,7 +50,7 @@ deeplearning-worker11
 # Important Note
 
 The experiments have been performed for a commit before the following PR was merged 
- :: https://github.com/apache/incubator-mxnet/pull/8111. One of the factors contributing to the variance in number of batches in between runs on a single worker is the reset call made at start before one round of data iterator is finished leading to different num_batches for different runs. Also, the large variance in worker runtimes for different workers in distributed training is because of partitioning not guaranteed to be even. (https://github.com/apache/incubator-mxnet/pull/8111/files#diff-92c0e227fde4ecdd4d0aa9ac2a5529f9R225). See the full dataset experiment below for kdda. We still see a lot of variance among workers
+ :: https://github.com/apache/incubator-mxnet/pull/8111. One of the factors contributing to the variance in number of batches in between runs on a single worker is the reset call made at start before one round of data iterator is finished leading to different num_batches for different runs. Also, the large variance in worker runtimes for different workers in distributed training is because of partitioning not guaranteed to be even. (https://github.com/apache/incubator-mxnet/pull/8111/files#diff-92c0e227fde4ecdd4d0aa9ac2a5529f9R225). See the full dataset experiment below for kdda. We still see a lot of variance among workers because of partitioning not being even.
 
 # Results
 
