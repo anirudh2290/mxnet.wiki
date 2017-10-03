@@ -61,7 +61,7 @@ The experiments have been performed for a commit before the following PR was mer
 * NUM_MACHINES: The number of machines to run the experiment on
 * SLOWEST RUNTIME AMONG WORKER: The slowest of all worker runtimes.
 * WORKERi: The end to end runtime for WORKERi (for 10 epochs) averaged over multiple runs.
-* SPEEDUP for num_machines=m: (SLOWEST RUNTIME AMONG WORKER for num_machines=m) / (SLOWEST RUNTIME AMONG WORKER  for num_machines=1)
+* SPEEDUP for [num_machines=m]: (SLOWEST RUNTIME AMONG WORKER for num_machines=m) / (SLOWEST RUNTIME AMONG WORKER  for num_machines=1)
 
 ## avazu, batch_size: 32784, output_dim: 1024
 
