@@ -56,7 +56,7 @@ The experiments have been performed for a commit before the following PR was mer
 
 ## avazu, batch_size: 32784, output_dim: 1024
 
-|NUM_MACHINES|SLOWEST RUNTIME AMONG WORKER(in secs)|SPEEDUP|WORKER0(in secs)|WORKER1(in secs)|WORKER2(in secs)|WORKER3(in secs)|WORKER4(in secs)|WORKER5(in secs)|WORKER6(in secs)|WORKER7(in secs)|WORKER8(in secs)|WORKER9(in secs)|WORKER10(in secs)|WORKER11(in secs)|WORKER12(in secs)|WORKER13(in secs)|WORKER14(in secs)|WORKER15(in secs)|
+|NUM_MACHINES|SLOWEST RUNTIME AMONG WORKER(seconds)|SPEEDUP|WORKER0(seconds)|WORKER1(seconds)|WORKER2(seconds)|WORKER3(seconds)|WORKER4(seconds)|WORKER5(seconds)|WORKER6(seconds)|WORKER7(seconds)|WORKER8(seconds)|WORKER9(seconds)|WORKER10(seconds)|WORKER11(seconds)|WORKER12(seconds)|WORKER13(seconds)|WORKER14(seconds)|WORKER15(seconds)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |1|287.2880573|1|287.2880573||||||||||||||||
 |2|174.1945976|1.649236321|171.6125228|174.1945976|||||||||||||||
@@ -66,7 +66,7 @@ The experiments have been performed for a commit before the following PR was mer
 
 ## criteo, batch_size: 4096, output_dim: 32
 
-|NUM_MACHINES|SLOWEST RUNTIME AMONG WORKER(in secs)|SPEEDUP|WORKER0(in secs)|WORKER1(in secs)|WORKER2(in secs)|WORKER3(in secs)|WORKER4(in secs)|WORKER5(in secs)|WORKER6(in secs)|WORKER7(in secs)|WORKER8(in secs)|WORKER9(in secs)|WORKER10(in secs)|WORKER11(in secs)|WORKER12(in secs)|WORKER13(in secs)|WORKER14(in secs)|WORKER15(in secs)|
+|NUM_MACHINES|SLOWEST RUNTIME AMONG WORKER(seconds)|SPEEDUP|WORKER0(seconds)|WORKER1(seconds)|WORKER2(seconds)|WORKER3(seconds)|WORKER4(seconds)|WORKER5(seconds)|WORKER6(seconds)|WORKER7(seconds)|WORKER8(seconds)|WORKER9(seconds)|WORKER10(seconds)|WORKER11(seconds)|WORKER12(seconds)|WORKER13(seconds)|WORKER14(seconds)|WORKER15(seconds)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |1|320.4591443|1|320.4591443||||||||||||||||
 |2|134.2140288|2.38767249|134.2140288|133.7781797|||||||||||||||
@@ -76,7 +76,7 @@ The experiments have been performed for a commit before the following PR was mer
 
 ## kdda, batch_size: 4096, output_dim: 8
 
-|NUM_MACHINES|SLOWEST RUNTIME AMONG WORKER(in secs)|SPEEDUP|WORKER0(in secs)|WORKER1(in secs)|WORKER2(in secs)|WORKER3(in secs)|WORKER4(in secs)|WORKER5(in secs)|WORKER6(in secs)|WORKER7(in secs)|WORKER8(in secs)|WORKER9(in secs)|WORKER10(in secs)|WORKER11(in secs)|WORKER12(in secs)|WORKER13(in secs)|WORKER14(in secs)|WORKER15(in secs)|
+|NUM_MACHINES|SLOWEST RUNTIME AMONG WORKER(seconds)|SPEEDUP|WORKER0(seconds)|WORKER1(seconds)|WORKER2(seconds)|WORKER3(seconds)|WORKER4(seconds)|WORKER5(seconds)|WORKER6(seconds)|WORKER7(seconds)|WORKER8(seconds)|WORKER9(seconds)|WORKER10(seconds)|WORKER11(seconds)|WORKER12(seconds)|WORKER13(seconds)|WORKER14(seconds)|WORKER15(seconds)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |1|322.3493165|1|322.3493165||||||||||||||||
 |2|152.2661681|2.117012075|152.2661681|56.0047285|||||||||||||||
