@@ -95,6 +95,8 @@ The experiments have been performed for a commit before the following PR was mer
 
 # Full dataset experiment for kdda
 
+* WORKERi: The end to end runtime for WORKERi (for 10 epochs) averaged over multiple runs.
+
 |WORKER0(seconds)|WORKER1(seconds)|WORKER2(seconds)|WORKER3(seconds)|WORKER4(seconds)|WORKER5(seconds)|WORKER6(seconds)|WORKER7(seconds)|WORKER8(seconds)|WORKER9(seconds)|WORKER10(seconds)|WORKER11(seconds)|WORKER12(seconds)|WORKER13(seconds)|WORKER14(seconds)|WORKER15(seconds)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |305.645803928|332.092835903|334.780326128|334.998679161|343.547188997|344.171431065|343.63071084|337.439732075|349.839564085|351.485404968|354.654353857|346.672199011|357.655499935|366.253351927|361.332320929|374.920572042|
