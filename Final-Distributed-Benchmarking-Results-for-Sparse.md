@@ -63,7 +63,7 @@ The experiments have been performed for a commit before the following PR was mer
 * WORKERi: The end to end runtime for WORKERi (for 10 epochs) averaged over multiple runs.
 * SPEEDUP for [num_machines=m]: (SLOWEST RUNTIME AMONG WORKER for num_machines=m) / (SLOWEST RUNTIME AMONG WORKER  for num_machines=1)
 
-## avazu, batch_size: 32784, output_dim: 1024
+## avazu test dataset, batch_size: 32784, output_dim: 1024
 
 |NUM_MACHINES|SLOWEST RUNTIME AMONG WORKER(seconds)|SPEEDUP|WORKER0(seconds)|WORKER1(seconds)|WORKER2(seconds)|WORKER3(seconds)|WORKER4(seconds)|WORKER5(seconds)|WORKER6(seconds)|WORKER7(seconds)|WORKER8(seconds)|WORKER9(seconds)|WORKER10(seconds)|WORKER11(seconds)|WORKER12(seconds)|WORKER13(seconds)|WORKER14(seconds)|WORKER15(seconds)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -73,7 +73,7 @@ The experiments have been performed for a commit before the following PR was mer
 |8|55.76332435|5.151917692|42.84291658|55.76332435|42.58375612|43.24533948|44.04461628|41.84724376|43.5917654|41.57216197|||||||||
 |16|32.00695248|8.975801663|22.85826961|21.71531868|23.15168015|23.01040534|22.99628973|22.96320085|22.58721086|23.12547255|23.48303775|32.00695248|22.98324096|22.46027581|22.49633149|22.81446465|27.68898551|23.36792783|
 
-## criteo, batch_size: 4096, output_dim: 32
+## criteo test dataset, batch_size: 4096, output_dim: 32
 
 |NUM_MACHINES|SLOWEST RUNTIME AMONG WORKER(seconds)|SPEEDUP|WORKER0(seconds)|WORKER1(seconds)|WORKER2(seconds)|WORKER3(seconds)|WORKER4(seconds)|WORKER5(seconds)|WORKER6(seconds)|WORKER7(seconds)|WORKER8(seconds)|WORKER9(seconds)|WORKER10(seconds)|WORKER11(seconds)|WORKER12(seconds)|WORKER13(seconds)|WORKER14(seconds)|WORKER15(seconds)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -83,7 +83,7 @@ The experiments have been performed for a commit before the following PR was mer
 |8|37.26959534|8.598406862|37.09379182|35.75921435|37.26959534|35.10171499|36.77896743|34.71712542|35.5227128|35.78200464|||||||||
 |16|28.23276761|11.35061035|22.65901732|22.82429329|22.53910393|23.29732177|23.63758925|22.87697506|22.94470572|28.23276761|21.31139401|20.89695154|21.73933918|20.36472532|20.60589845|21.196763|20.7089105|21.11429569|
 
-## kdda, batch_size: 4096, output_dim: 8
+## kdda test dataset, batch_size: 4096, output_dim: 8
 
 |NUM_MACHINES|SLOWEST RUNTIME AMONG WORKER(seconds)|SPEEDUP|WORKER0(seconds)|WORKER1(seconds)|WORKER2(seconds)|WORKER3(seconds)|WORKER4(seconds)|WORKER5(seconds)|WORKER6(seconds)|WORKER7(seconds)|WORKER8(seconds)|WORKER9(seconds)|WORKER10(seconds)|WORKER11(seconds)|WORKER12(seconds)|WORKER13(seconds)|WORKER14(seconds)|WORKER15(seconds)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
