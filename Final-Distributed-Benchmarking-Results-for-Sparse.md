@@ -95,21 +95,6 @@ The experiments have been performed for a commit before the following PR was mer
 
 # Full dataset experiment for kdda
 
-```
-2017-10-02 23:26:59,848 num_worker = 16, rank = 15, time cost = 305.645803928
-2017-10-02 23:27:26,296 num_worker = 16, rank = 14, time cost = 332.092835903
-2017-10-02 23:27:28,985 num_worker = 16, rank = 12, time cost = 334.780326128
-2017-10-02 23:27:29,191 num_worker = 16, rank = 13, time cost = 334.998679161
-2017-10-02 23:27:37,758 num_worker = 16, rank = 5, time cost = 343.547188997
-2017-10-02 23:27:38,366 num_worker = 16, rank = 9, time cost = 344.171431065
-2017-10-02 23:27:38,378 num_worker = 16, rank = 11, time cost = 343.63071084
-2017-10-02 23:27:42,733 num_worker = 16, rank = 8, time cost = 337.439732075
-2017-10-02 23:27:44,032 num_worker = 16, rank = 4, time cost = 349.839564085
-2017-10-02 23:27:45,662 num_worker = 16, rank = 10, time cost = 351.485404968
-2017-10-02 23:27:48,844 num_worker = 16, rank = 2, time cost = 354.654353857
-2017-10-02 23:27:50,514 num_worker = 16, rank = 3, time cost = 346.672199011
-2017-10-02 23:27:51,851 num_worker = 16, rank = 1, time cost = 357.655499935
-2017-10-02 23:28:00,448 num_worker = 16, rank = 7, time cost = 366.253351927
-2017-10-02 23:28:07,188 num_worker = 16, rank = 6, time cost = 361.332320929
-2017-10-02 23:28:09,112 num_worker = 16, rank = 0, time cost = 374.920572042
-```
+|WORKER0(seconds)|WORKER1(seconds)|WORKER2(seconds)|WORKER3(seconds)|WORKER4(seconds)|WORKER5(seconds)|WORKER6(seconds)|WORKER7(seconds)|WORKER8(seconds)|WORKER9(seconds)|WORKER10(seconds)|WORKER11(seconds)|WORKER12(seconds)|WORKER13(seconds)|WORKER14(seconds)|WORKER15(seconds)|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|305.645803928|332.092835903|334.780326128|334.998679161|343.547188997|344.171431065|343.63071084|337.439732075|349.839564085|351.485404968|354.654353857|346.672199011|357.655499935|366.253351927|361.332320929|374.920572042|
