@@ -45,14 +45,14 @@ deeplearning-worker11
 
 * Therefore it will launch a server and worker process on each of the hosts. We are using a similar setup for all the experiments and thus each host which is participating in distributed training will have 1 worker and 1 server process.
 
-* The commit id used for the experiment is 065adb3702c110af7b537799be3ec9c16c27a72b.
+* The commit id used for the experiment is `065adb3702c110af7b537799be3ec9c16c27a72b`.
 
 * The experiment has been run 6 times for each num_machines row and the runtime results for workers have been averaged. 
 
 # Important Note
 
 The experiments have been performed for a commit before the following PR was merged 
- :: https://github.com/apache/incubator-mxnet/pull/8111. One of the factors contributing to the variance in number of batches in between runs on a single worker is the reset call made at start before one round of data iterator is finished leading to different num_batches for different runs. Also, the large variance in worker runtimes for different workers in distributed training is because of partitioning not guaranteed to be even. (https://github.com/apache/incubator-mxnet/pull/8111/files#diff-92c0e227fde4ecdd4d0aa9ac2a5529f9R225). See the full dataset experiment below for kdda. We still see a lot of variance among workers because of partitioning not being even.
+ :: https://github.com/apache/incubator-mxnet/pull/8111. One of the factors contributing to the variance in the number of batches in between runs on a single worker is the `reset()` call made at the start before one round of data iterator is finished leading to different num_batches for different runs. Also, the large variance in worker runtimes for different workers in distributed training is because of partitioning not guaranteed to be even. (https://github.com/apache/incubator-mxnet/pull/8111/files#diff-92c0e227fde4ecdd4d0aa9ac2a5529f9R225). See the full dataset experiment below for kdda. We still see a lot of variance among workers because of partitioning not being even.
 
 # Results
 
