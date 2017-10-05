@@ -10,7 +10,7 @@ If it is two machines it will have a server and worker process running on each o
 # Model and Experiment Details
 
 * We are using the [sparse_end2end.py](https://github.com/apache/incubator-mxnet/blob/master/benchmark/python/sparse/sparse_end2end.py) for doing the benchmark. 
-* The script contains a linear regression model with softmax output and uses SGD optimizer to update the weights. The input is CSR ndarray and the weight matrix is RSP. The operator used is dot(csr, rsp). We run the training for 10 epochs and measure the results. An example usage of the script is as follows : 
+* The script contains a linear regression model (without the bias term) with softmax output and uses SGD optimizer to update the weights. The input is CSR ndarray and the weight matrix is RSP. The operator used is dot(csr, rsp). We run the training for 10 epochs and measure the results. An example usage of the script is as follows : 
 
 ```
 python <MXNET_DIR>/benchmark/python/sparse/sparse_end2end.py --output-dim 1024 --batch-size=32784 --dataset=avazu --enable-logging-for=0,1,2,3,4,5,6,7,8,9,10,11 --kvstore=dist_async --num-epoch=10
