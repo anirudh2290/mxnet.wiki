@@ -76,6 +76,7 @@ The experiments have been performed for a commit before the following PR was mer
 Possible causes of the imperfect scaling:
 - number of output dimension is huge, leading to much more network traffic
 - the dataset is much denser than the others
+- we are comparing the slowest worker runtime for speedup, if we do the speedup calculation using the median runtime of the workers we get speedup of 12.5
 
 ## criteo test dataset, batch_size: 4096, output_dim: 32
 
