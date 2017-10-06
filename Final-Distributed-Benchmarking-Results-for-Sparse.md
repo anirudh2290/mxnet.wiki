@@ -73,7 +73,9 @@ The experiments have been performed for a commit before the following PR was mer
 |8|55.76332435|5.151917692|42.84291658|55.76332435|42.58375612|43.24533948|44.04461628|41.84724376|43.5917654|41.57216197|||||||||
 |16|32.00695248|8.975801663|22.85826961|21.71531868|23.15168015|23.01040534|22.99628973|22.96320085|22.58721086|23.12547255|23.48303775|32.00695248|22.98324096|22.46027581|22.49633149|22.81446465|27.68898551|23.36792783|
 
-Possible causes of the imperfect scaling:
+### Summary for avazu results
+
+On a single worker the time taken to do the training is 287 seconds while on 16 workers, the slowest worker takes 32 seconds. There is some variance in the runtime of workers as you can see from the data with the fastest worker finishing 10 seconds before the slowest worker. The scaling is 9X on 16 workers. Some of the possible causes of the imperfect scaling:
 - number of output dimension is huge, leading to much more network traffic
 - the dataset is much denser than the others
 - we are comparing the slowest worker runtime for speedup, if we do the speedup calculation using the median runtime of the workers we get speedup of 12.5
@@ -88,6 +90,10 @@ Possible causes of the imperfect scaling:
 |8|37.26959534|8.598406862|37.09379182|35.75921435|37.26959534|35.10171499|36.77896743|34.71712542|35.5227128|35.78200464|||||||||
 |16|28.23276761|11.35061035|22.65901732|22.82429329|22.53910393|23.29732177|23.63758925|22.87697506|22.94470572|28.23276761|21.31139401|20.89695154|21.73933918|20.36472532|20.60589845|21.196763|20.7089105|21.11429569|
 
+### Summary for criteo results
+
+On a single worker the time taken to do the training is 320 seconds while on 16 workers, the slowest worker takes 28 seconds. The difference between fastest and slowest worker is close to 8 seconds. The scaling is 11.5X on 16 workers. 
+
 ## kdda test dataset, batch_size: 4096, output_dim: 8
 
 |NUM_MACHINES|SLOWEST RUNTIME AMONG WORKER(seconds)|SPEEDUP|WORKER0(seconds)|WORKER1(seconds)|WORKER2(seconds)|WORKER3(seconds)|WORKER4(seconds)|WORKER5(seconds)|WORKER6(seconds)|WORKER7(seconds)|WORKER8(seconds)|WORKER9(seconds)|WORKER10(seconds)|WORKER11(seconds)|WORKER12(seconds)|WORKER13(seconds)|WORKER14(seconds)|WORKER15(seconds)|
@@ -98,6 +104,11 @@ Possible causes of the imperfect scaling:
 |8|38.6655634|8.336858128|38.6655634|17.77295431|16.99732262|17.93868786|17.35414038|16.68588871|17.0220588|16.74347107|||||||||
 |16|20.69872398|15.57339075|20.69872398|16.74933181|11.99427773|12.32047569|12.54608685|12.17584972|12.66074888|12.0352035|11.99997986|11.96278872|11.72612387|11.86328058|12.02945746|11.76552521|11.72321774|12.07822296|
 
+
+### Summary for kdda results
+
+For kdda we get the best scaling of 15x for 16 workers. The difference between fastest and slowest workers for kdda is close to 9 seconds.
+
 # Full dataset experiment for kdda
 
 * WORKERi: The end to end runtime for WORKERi (for 10 epochs) averaged over multiple runs.
@@ -105,3 +116,7 @@ Possible causes of the imperfect scaling:
 |WORKER0(seconds)|WORKER1(seconds)|WORKER2(seconds)|WORKER3(seconds)|WORKER4(seconds)|WORKER5(seconds)|WORKER6(seconds)|WORKER7(seconds)|WORKER8(seconds)|WORKER9(seconds)|WORKER10(seconds)|WORKER11(seconds)|WORKER12(seconds)|WORKER13(seconds)|WORKER14(seconds)|WORKER15(seconds)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |305.645803928|332.092835903|334.780326128|334.998679161|343.547188997|344.171431065|343.63071084|337.439732075|349.839564085|351.485404968|354.654353857|346.672199011|357.655499935|366.253351927|361.332320929|374.920572042|
+
+### Summary for full dataset experiment
+
+There is a huge variance among workers when training on the full kdda dataset. The worker runtime between maximum and minimum workers differs by 70 seconds. 
