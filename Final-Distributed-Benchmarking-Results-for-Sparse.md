@@ -75,7 +75,7 @@ The experiments have been performed for a commit before the following PR was mer
 
 ### Summary for avazu results
 
-On a single worker the time taken to do the training is 287 seconds while on 16 workers, the slowest worker takes 32 seconds. There is some variance in the runtime of workers as you can see from the data with the fastest worker finishing 10 seconds before the slowest worker. The scaling is 9X on 16 workers. Some of the possible causes of the imperfect scaling:
+On a single worker the time taken to do the training is 287 seconds while on 16 workers, the slowest worker takes 32 seconds. There is some variance in the runtime of workers as you can see from the data with the fastest worker finishing 10 seconds before the slowest worker. The speedup is 9X on 16 workers. Some of the possible causes of the imperfect scaling:
 - number of output dimension is huge, leading to much more network traffic
 - the dataset is much denser than the others
 - we are comparing the slowest worker runtime for speedup, if we do the speedup calculation using the median runtime of the workers we get speedup of 12.5
@@ -92,7 +92,7 @@ On a single worker the time taken to do the training is 287 seconds while on 16 
 
 ### Summary for criteo results
 
-On a single worker the time taken to do the training is 320 seconds while on 16 workers, the slowest worker takes 28 seconds. The difference between fastest and slowest worker is close to 8 seconds. The scaling is 11.5X on 16 workers. 
+On a single worker the time taken to do the training is 320 seconds while on 16 workers, the slowest worker takes 28 seconds. The difference between fastest and slowest worker is close to 8 seconds. The speedup is 11.5X on 16 workers. 
 
 ## kdda test dataset, batch_size: 4096, output_dim: 8
 
@@ -107,7 +107,7 @@ On a single worker the time taken to do the training is 320 seconds while on 16 
 
 ### Summary for kdda results
 
-For kdda we get the best scaling of 15x for 16 workers. The difference between fastest and slowest workers for kdda is close to 9 seconds.
+For kdda we get the best speedup of 15x for 16 workers. The difference between fastest and slowest workers for kdda is close to 9 seconds.
 
 # Full dataset experiment for kdda
 
